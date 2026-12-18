@@ -1,0 +1,5282 @@
+[
+  {
+    "id": "00-05",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 3,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Survei melalui aplikasi bus menemukan mayoritas responden puas. Siapa paling mungkin luput jika hasil dipakai untuk seluruh penumpang?",
+    "options": [
+      "Penumpang yang hanya membeli tiket di loket dan tidak memakai aplikasi",
+      "Pengguna aplikasi yang tidak puas",
+      "Pembeli tiket lewat aplikasi",
+      "Pelanggan yang memesan via aplikasi setiap hari"
+    ],
+    "answer": 0,
+    "explanation": "Saluran rekrutmen menutup akses kelompok ini.",
+    "rationales": [
+      "Saluran rekrutmen menutup akses kelompok ini.",
+      "Mereka tetap dapat merespons.",
+      "Mereka termasuk jangkauan.",
+      "Mereka terpapar survei."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-06",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 4,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Dua kolam menghijau setelah hujan. Hanya kolam dekat kebun menerima limpasan pupuk. Apa implikasinya bagi dugaan bahwa limpasan pupuk kebun diperlukan agar kolam menghijau?",
+    "options": [
+      "Pupuk pasti tidak memengaruhi warna kolam mana pun",
+      "Kedua kolam menerima pupuk",
+      "Kolam kedua menjadi contoh penyangkal",
+      "Hujan pasti penyebabnya"
+    ],
+    "answer": 2,
+    "explanation": "Akibat muncul tanpa faktor yang disebut perlu.",
+    "rationales": [
+      "Tidak perlu berbeda dari tidak berpengaruh.",
+      "Bertentangan dengan data.",
+      "Akibat muncul tanpa faktor yang disebut perlu.",
+      "Kebersamaan waktu belum cukup."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-07",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 3,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Jumlah laporan perundungan naik setelah kanal anonim dibuka. Data tambahan paling relevan untuk membedakan peningkatan kejadian dari peningkatan pelaporan?",
+    "options": [
+      "Perbandingan jumlah kunjungan ke laman kanal sebelum dan sesudah promosi",
+      "Survei pengalaman korban yang konsisten sebelum dan sesudah",
+      "Jumlah petugas kanal",
+      "Biaya pembuatan kanal"
+    ],
+    "answer": 1,
+    "explanation": "Survei terpisah memberi ukuran kejadian yang tidak bergantung pada kanal baru.",
+    "rationales": [
+      "Kunjungan tidak mengukur banyaknya kejadian.",
+      "Survei terpisah memberi ukuran kejadian yang tidak bergantung pada kanal baru.",
+      "Mengukur kapasitas.",
+      "Mengukur pengeluaran."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-08",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 2,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Pada lima hari pasar, waktu tempuh rata-rata lebih panjang daripada pada lima hari biasa. Prediksi paling wajar untuk hari pasar berikutnya jika kondisi serupa?",
+    "options": [
+      "Perjalanan cenderung lebih lama",
+      "Semua kendaraan terlambat",
+      "Lama perjalanan pasti berlipat",
+      "Pasar pasti satu-satunya sebab"
+    ],
+    "answer": 0,
+    "explanation": "Pola rata-rata memberi kecenderungan dengan ketidakpastian.",
+    "rationales": [
+      "Pola rata-rata memberi kecenderungan dengan ketidakpastian.",
+      "Rata-rata tidak mewakili semua kendaraan.",
+      "Tidak ada ukuran kelipatan.",
+      "Penyebab lain belum disisihkan."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-09",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 4,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Puskesmas membandingkan jumlah pasien sembuh di dua klinik. Klinik A mencatat dua kali lebih banyak pasien sembuh. Apa yang diperlukan untuk membandingkan proporsi sembuh?",
+    "options": [
+      "Total pasien di masing-masing kelompok klinik",
+      "Selisih pasien sembuh saja",
+      "Perbandingan jumlah perawat tetap di kedua klinik",
+      "Luas klinik"
+    ],
+    "answer": 0,
+    "explanation": "Proporsi membutuhkan penyebut yang sesuai untuk masing-masing pembilang.",
+    "rationales": [
+      "Proporsi membutuhkan penyebut yang sesuai untuk masing-masing pembilang.",
+      "Masih berupa frekuensi.",
+      "Bukan penyebut pasien.",
+      "Tidak menentukan jumlah kasus."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-10",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 3,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Sebuah artikel menyebut semua pekerja jarak jauh lebih produktif. Temuan mana cukup untuk menyangkal klaim itu?",
+    "options": [
+      "Seorang pekerja menghasilkan lebih sedikit keluaran setara saat bekerja jarak jauh",
+      "Biaya internet meningkat",
+      "Sebagian besar pekerja memilih ke kantor meski waktu tempuh bertambah",
+      "Sebagian rumah bising"
+    ],
+    "answer": 0,
+    "explanation": "Klaim universal gugur oleh satu pengecualian terukur.",
+    "rationales": [
+      "Klaim universal gugur oleh satu pengecualian terukur.",
+      "Biaya bukan produktivitas.",
+      "Kesukaan berbeda dari hasil.",
+      "Dampaknya belum terukur."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-11",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 4,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Setelah program baca, skor peserta naik. Semua peserta mengulang tes yang sama. Rancangan pembanding terbaik untuk memisahkan efek pengulangan?",
+    "options": [
+      "Peserta mengulang lagi",
+      "Kelompok lain hanya ikut tes akhir",
+      "Kelompok acak tanpa program mengulang tes pada jeda yang sama",
+      "Peserta program membandingkan tingkat kesulitan tes pertama dan tes kedua"
+    ],
+    "answer": 2,
+    "explanation": "Kedua kelompok mengalami pengulangan sehingga selisih kenaikan lebih informatif.",
+    "rationales": [
+      "Paparan justru bertambah.",
+      "Tidak mengukur kenaikan akibat mengulang.",
+      "Kedua kelompok mengalami pengulangan sehingga selisih kenaikan lebih informatif.",
+      "Pendapat tidak mengukur efek ulang."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-12",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 3,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Pola keretakan muncul pada jembatan yang berbeda tetapi memakai campuran beton dari satu batch. Langkah awal paling informatif?",
+    "options": [
+      "Ganti nama pemasok",
+      "Bandingkan dengan jembatan serupa dari batch lain pada beban sebanding",
+      "Hitung jembatan retak di seluruh provinsi tanpa memilah jenis beton",
+      "Catat warna pagar"
+    ],
+    "answer": 1,
+    "explanation": "Variasi batch dalam kondisi serupa menguji dugaan material.",
+    "rationales": [
+      "Tidak menguji material.",
+      "Variasi batch dalam kondisi serupa menguji dugaan material.",
+      "Populasi terlalu luas tanpa perbandingan.",
+      "Tidak berkaitan dengan campuran."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-13",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 5,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Di tiap tingkat kelas, proporsi lulus program A melebihi B. Secara gabungan B justru lebih tinggi. Penjelasan yang mungkin?",
+    "options": [
+      "B lebih terkonsentrasi di tingkat yang mudah lulus",
+      "Ukuran setiap kelompok sama persis",
+      "Semua tingkat memiliki kelulusan B yang sama",
+      "Proporsi peserta di setiap tingkat identik pada kedua program"
+    ],
+    "answer": 0,
+    "explanation": "Rata-rata gabungan dibobot menurut komposisi peserta sehingga urutan dapat berbalik.",
+    "rationales": [
+      "Rata-rata gabungan dibobot menurut komposisi peserta sehingga urutan dapat berbalik.",
+      "Ini juga menghasilkan bobot sama.",
+      "Jika demikian setiap nilai A melampaui nilai tetap itu.",
+      "Bobot sama mempertahankan urutan."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "00-14",
+    "subject": 0,
+    "topic": 0,
+    "difficulty": 3,
+    "competency": "Menilai bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Warga menilai halte baru mengurangi penggunaan mobil karena parkir stasiun lebih sepi. Fakta alternatif paling langsung?",
+    "options": [
+      "Tarif bus turun",
+      "Parkir lebih murah dibuka di sebelah stasiun",
+      "Halte diberi bangku",
+      "Selang keberangkatan bus lebih pendek pada jam sibuk"
+    ],
+    "answer": 1,
+    "explanation": "Mobil dapat berpindah lokasi tanpa perubahan moda.",
+    "rationales": [
+      "Juga mendukung penggunaan bus.",
+      "Mobil dapat berpindah lokasi tanpa perubahan moda.",
+      "Mendukung kenyamanan bus.",
+      "Mendukung perpindahan moda."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-05",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 3,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Lima presentasi diurutkan. R sebelum T, S sesudah T, U sebelum R, V terakhir. Siapa tepat di tengah?",
+    "options": [
+      "U",
+      "T",
+      "S",
+      "R"
+    ],
+    "answer": 1,
+    "explanation": "Urutan yang dipaksa ialah U, R, T, S, V.",
+    "rationales": [
+      "Urutan pertama.",
+      "Urutan yang dipaksa ialah U, R, T, S, V.",
+      "Urutan keempat.",
+      "Urutan kedua."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-06",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 4,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Jika K aktif maka L atau M aktif, boleh keduanya. L dan N tidak boleh aktif bersama. K dan N aktif. Simpulan?",
+    "options": [
+      "L aktif",
+      "M nonaktif",
+      "M aktif",
+      "K nonaktif"
+    ],
+    "answer": 2,
+    "explanation": "N meniadakan L sehingga kewajiban K hanya dapat dipenuhi M.",
+    "rationales": [
+      "Bertentangan dengan N.",
+      "K kehilangan kedua pilihan.",
+      "N meniadakan L sehingga kewajiban K hanya dapat dipenuhi M.",
+      "Bertentangan dengan premis."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-07",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 2,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Hanya anggota yang dapat meminjam alat. Reza anggota. Apa status hak pinjam Reza berdasarkan informasi ini?",
+    "options": [
+      "Belum pasti",
+      "Pasti bisa",
+      "Pasti dilarang",
+      "Pasti pernah meminjam"
+    ],
+    "answer": 0,
+    "explanation": "Keanggotaan perlu, tetapi mungkin ada syarat lain.",
+    "rationales": [
+      "Keanggotaan perlu, tetapi mungkin ada syarat lain.",
+      "Menyamakan perlu dengan cukup.",
+      "Tidak ada larangan untuk anggota.",
+      "Kemampuan berbeda dari riwayat."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-08",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 4,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Ada penerjemah yang juga editor. Tidak satu pun editor boleh menilai naskah sendiri. Maka …",
+    "options": [
+      "Penerjemah selalu boleh menilai naskah sendiri",
+      "Semua editor penerjemah",
+      "Sebagian penerjemah tidak boleh menilai naskah sendiri",
+      "Setiap penerjemah yang juga editor boleh menilai naskah sendiri"
+    ],
+    "answer": 2,
+    "explanation": "Ambil penerjemah yang termasuk editor lalu terapkan larangan.",
+    "rationales": [
+      "Ada pengecualian pasti.",
+      "Irisan tidak berarti cakupan penuh.",
+      "Ambil penerjemah yang termasuk editor lalu terapkan larangan.",
+      "Editor justru dibatasi untuk naskah sendiri."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-09",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 3,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Server cadangan menyala jika dan hanya jika sakelar A dan B sama-sama aktif. Server mati dan A aktif. Bagaimana B?",
+    "options": [
+      "Aktif persis ketika A aktif",
+      "Aktif",
+      "Bebas aktif atau nonaktif",
+      "Nonaktif"
+    ],
+    "answer": 3,
+    "explanation": "Jika B aktif, keduanya aktif sehingga server menyala.",
+    "rationales": [
+      "A aktif akan memaksa B aktif.",
+      "Memaksa server menyala.",
+      "Kondisi A mempersempit kemungkinan.",
+      "Jika B aktif, keduanya aktif sehingga server menyala."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-10",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 5,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Tiga kotak berlabel “merah”, “biru”, dan “campuran”. Isinya masing-masing satu jenis berbeda dari ketiga label itu. Semua label salah. Satu bola dari kotak berlabel campuran berwarna biru. Isi kotak berlabel merah?",
+    "options": [
+      "Merah saja",
+      "Biru saja",
+      "Campuran",
+      "Tidak dapat ditentukan"
+    ],
+    "answer": 2,
+    "explanation": "Kotak campuran sebenarnya biru. Kotak merah tidak mungkin merah ataupun biru, jadi campuran.",
+    "rationales": [
+      "Label harus salah.",
+      "Sudah mengisi kotak berlabel campuran.",
+      "Kotak campuran sebenarnya biru. Kotak merah tidak mungkin merah ataupun biru, jadi campuran.",
+      "Syarat semua label salah cukup."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-11",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 4,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Tepat dua dari tiga usulan X, Y, Z diterima. X memerlukan Y, sedangkan Y dan Z tidak boleh bersama. Pasangan terpilih?",
+    "options": [
+      "X dan Y",
+      "Tidak ada pasangan",
+      "X dan Z",
+      "Y dan Z"
+    ],
+    "answer": 0,
+    "explanation": "YZ dilarang dan XZ tidak memuat Y. XY memenuhi keduanya.",
+    "rationales": [
+      "YZ dilarang dan XZ tidak memuat Y. XY memenuhi keduanya.",
+      "XY sah.",
+      "X perlu Y.",
+      "Keduanya tidak kompatibel."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-12",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 3,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Semua tiket daring berkode. Tidak ada tiket berkode yang diproses manual. Tiket P diproses manual. Maka …",
+    "options": [
+      "P mempunyai kode tiket",
+      "P pasti gratis",
+      "P bukan tiket daring",
+      "P tidak sah"
+    ],
+    "answer": 2,
+    "explanation": "Pemrosesan manual meniadakan kode dan akibatnya meniadakan asal daring.",
+    "rationales": [
+      "Kode menghalangi proses manual.",
+      "Harga tidak dibahas.",
+      "Pemrosesan manual meniadakan kode dan akibatnya meniadakan asal daring.",
+      "Keabsahan tidak dibahas."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-13",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 5,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Ani berkata, “Budi berbohong.” Budi berkata, “Cici berbohong.” Cici berkata, “Ani dan Budi berbeda dalam hal berkata benar.” Setiap orang hanya mengucapkan satu pernyataan. Siapa yang berkata benar?",
+    "options": [
+      "Cici saja",
+      "Ketiganya",
+      "Ani dan Cici",
+      "Budi saja"
+    ],
+    "answer": 2,
+    "explanation": "Ucapan Ani membuat nilai kebenarannya berlawanan dengan Budi. Cici benar, maka Budi salah dan Ani benar.",
+    "rationales": [
+      "Budi salah membuat Ani benar.",
+      "Ani dan Budi tidak bisa sama-sama benar.",
+      "Ucapan Ani membuat nilai kebenarannya berlawanan dengan Budi. Cici benar, maka Budi salah dan Ani benar.",
+      "Perbedaan Ani dan Budi justru membenarkan Cici."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "01-14",
+    "subject": 0,
+    "topic": 1,
+    "difficulty": 3,
+    "competency": "Menarik simpulan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Aturan “Jika hujan maka lapangan ditutup” dilanggar tepat pada keadaan apa?",
+    "options": [
+      "Hujan dan lapangan terbuka",
+      "Cuaca cerah dan lapangan terbuka",
+      "Hujan dan ditutup",
+      "Cerah dan ditutup"
+    ],
+    "answer": 0,
+    "explanation": "Implikasi salah hanya ketika syarat terpenuhi tetapi akibat tidak.",
+    "rationales": [
+      "Implikasi salah hanya ketika syarat terpenuhi tetapi akibat tidak.",
+      "Syarat tidak terpenuhi.",
+      "Ini memenuhi aturan.",
+      "Aturan tidak mengatur cuaca cerah."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-05",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 3,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Kertas daur ulang menyusut 10% tiap tahap. Dari 200 kg, berapa kilogram hilang dalam dua tahap?",
+    "options": [
+      "38",
+      "20",
+      "162",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "Sisa 200 × 0,9² = 162. Selisihnya 38.",
+    "rationales": [
+      "Sisa 200 × 0,9² = 162. Selisihnya 38.",
+      "Hanya tahap pertama.",
+      "Ini massa tersisa.",
+      "Memakai massa awal dua kali."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-06",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 4,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "P dan Q berbagi biaya 3 ∶ 5. Setelah Q mengalihkan Rp12 ribu beban ke P, keduanya sama. Total biaya dalam ribuan rupiah?",
+    "options": [
+      "48",
+      "96",
+      "120",
+      "72"
+    ],
+    "answer": 1,
+    "explanation": "Pengalihan 12 menutup selisih 24 atau dua bagian. Total delapan bagian.",
+    "rationales": [
+      "Menutup selisih hanya dari satu sisi.",
+      "Pengalihan 12 menutup selisih 24 atau dua bagian. Total delapan bagian.",
+      "Selisih awal menjadi 30.",
+      "Selisih awal hanya 18."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-07",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 3,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Sepeda menempuh dua ruas sama panjang dengan kecepatan 12 dan 18 km/jam. Kecepatan rata-rata perjalanan tanpa berhenti?",
+    "options": [
+      "14,4 km/jam",
+      "13 km/jam",
+      "16 km/jam",
+      "15 km/jam"
+    ],
+    "answer": 0,
+    "explanation": "Misalkan masing-masing 36 km. Total 72 km ditempuh 3 + 2 jam.",
+    "rationales": [
+      "Misalkan masing-masing 36 km. Total 72 km ditempuh 3 + 2 jam.",
+      "Dalam lima jam hanya 65 km.",
+      "Terlalu membobot ruas cepat.",
+      "Rata-rata aritmetis berlaku untuk waktu sama."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-08",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 2,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Stok cukup untuk 18 orang selama 10 hari. Jika sejak awal untuk 15 orang dengan jatah sama, berapa hari stok bertahan?",
+    "options": [
+      "15",
+      "12",
+      "13",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Tersedia 180 jatah harian, dibagi 15.",
+    "rationales": [
+      "Memerlukan 225 jatah.",
+      "Tersedia 180 jatah harian, dibagi 15.",
+      "Memerlukan 195 jatah.",
+      "Lebih sedikit orang seharusnya lebih lama."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-09",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 4,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Label diskon 20% masih memberi untung 12% atas modal. Harga label sebelum diskon berapa persen di atas modal?",
+    "options": [
+      "35%",
+      "32%",
+      "28%",
+      "40%"
+    ],
+    "answer": 3,
+    "explanation": "Harga label terhadap modal ialah 1,12 dibagi 0,8 atau 1,4.",
+    "rationales": [
+      "Harga akhir hanya 108% modal.",
+      "Menjumlah persentase berbeda basis.",
+      "Harga akhir hanya 102,4% modal.",
+      "Harga label terhadap modal ialah 1,12 dibagi 0,8 atau 1,4."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-10",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 3,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Kran mengisi 8 liter per menit, kebocoran tetap 2 liter per menit. Bak berisi 15 liter saat mulai. Kapan isi mencapai 75 liter?",
+    "options": [
+      "10 menit",
+      "6 menit",
+      "7,5 menit",
+      "12,5 menit"
+    ],
+    "answer": 0,
+    "explanation": "Tambahan 60 liter dengan laju bersih 6 liter per menit.",
+    "rationales": [
+      "Tambahan 60 liter dengan laju bersih 6 liter per menit.",
+      "Menjumlah laju keluar.",
+      "Mengabaikan bocor.",
+      "Mengabaikan isi awal."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-11",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 5,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Sebanyak 60% siswa ikut musik dan 55% ikut olahraga. Jika 10% tidak ikut keduanya, berapa persen peserta musik juga ikut olahraga?",
+    "options": [
+      "41⅔%",
+      "15%",
+      "45,45%",
+      "25%"
+    ],
+    "answer": 0,
+    "explanation": "Irisan 60 + 55 − 90 = 25 persen dari seluruh siswa. Terhadap musik nilainya 25/60.",
+    "rationales": [
+      "Irisan 60 + 55 − 90 = 25 persen dari seluruh siswa. Terhadap musik nilainya 25/60.",
+      "Menganggap semua ikut.",
+      "Penyebut peserta olahraga.",
+      "Penyebut seluruh siswa."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-12",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 3,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Biji bermassa 80 kg mengandung air 25%. Setelah dikeringkan, air tinggal 20% dari massa akhir. Massa padat tidak berubah. Massa akhir?",
+    "options": [
+      "64 kg",
+      "75 kg",
+      "76 kg",
+      "60 kg"
+    ],
+    "answer": 1,
+    "explanation": "Padatan 60 kg merupakan 80% massa akhir, sehingga total 75 kg.",
+    "rationales": [
+      "Mengalikan massa awal dengan fraksi akhir.",
+      "Padatan 60 kg merupakan 80% massa akhir, sehingga total 75 kg.",
+      "Selisih persentase bukan susut massa langsung.",
+      "Hanya padatan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-13",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 4,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Dua tim menanam pohon. Produktivitas per orang tim A 50% lebih tinggi, tetapi anggotanya hanya 80% dari tim B. Rasio hasil A terhadap B dalam waktu sama?",
+    "options": [
+      "13 ∶ 10",
+      "3 ∶ 2",
+      "6 ∶ 5",
+      "4 ∶ 5"
+    ],
+    "answer": 2,
+    "explanation": "Faktor hasil 1,5 × 0,8 = 1,2.",
+    "rationales": [
+      "Menjumlah perubahan.",
+      "Mengabaikan ukuran tim.",
+      "Faktor hasil 1,5 × 0,8 = 1,2.",
+      "Mengabaikan produktivitas."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "02-14",
+    "subject": 0,
+    "topic": 2,
+    "difficulty": 3,
+    "competency": "Menafsirkan besaran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Urutan pengiriman per hari adalah 4, 7, 13, 22, 34. Jika selisih harian terus bertambah dengan jumlah tetap yang sama, berapa total hari kelima dan keenam?",
+    "options": [
+      "83",
+      "71",
+      "49",
+      "80"
+    ],
+    "answer": 0,
+    "explanation": "Selisih 3, 6, 9, 12, berikutnya 15. Dua hari terakhir 34 + 49.",
+    "rationales": [
+      "Selisih 3, 6, 9, 12, berikutnya 15. Dua hari terakhir 34 + 49.",
+      "Menambah 3 langsung ke jumlah hari kelima.",
+      "Hanya hari keenam.",
+      "Mengulang selisih 12."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-05",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 3,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "3",
+    "visual": null,
+    "prompt": "Frasa “ruang gerak” paling tepat diganti dengan …",
+    "options": [
+      "Ukuran lengan",
+      "Lebar jalan",
+      "Keleluasaan berusaha",
+      "Kecepatan produksi"
+    ],
+    "answer": 2,
+    "explanation": "Tekanan biaya mengurangi pilihan perajin dalam berusaha.",
+    "rationales": [
+      "Bukan makna fisik.",
+      "Jalan tidak dibicarakan.",
+      "Tekanan biaya mengurangi pilihan perajin dalam berusaha.",
+      "Tidak disebut waktu."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-06",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 3,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "3",
+    "visual": null,
+    "prompt": "Kata “menyiasatinya” menggambarkan tindakan …",
+    "options": [
+      "Menyembunyikan pendapatan",
+      "Menetapkan tarif sewa",
+      "Mencari cara menghadapi kendala",
+      "Menghentikan usaha"
+    ],
+    "answer": 2,
+    "explanation": "Berbagi tempat ialah strategi menghadapi sewa mahal.",
+    "rationales": [
+      "Tidak didukung.",
+      "Perajin menanggapi harga.",
+      "Berbagi tempat ialah strategi menghadapi sewa mahal.",
+      "Bengkel masih dipakai."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-07",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 4,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "4",
+    "visual": null,
+    "prompt": "“Tidak selalu berimpit” menyatakan bahwa kedua sumber …",
+    "options": [
+      "Identik seluruhnya",
+      "Tidak dapat dibandingkan",
+      "Selalu bertentangan",
+      "Dapat berlainan"
+    ],
+    "answer": 3,
+    "explanation": "Penulis membatasi kesesuaian tanpa menolak semua persamaan.",
+    "rationales": [
+      "Melawan penyangkalan.",
+      "Teks sudah membandingkan.",
+      "Masih dapat bersinggungan.",
+      "Penulis membatasi kesesuaian tanpa menolak semua persamaan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-08",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 2,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "4",
+    "visual": null,
+    "prompt": "Unsur makna utama “partisipatif” dalam kutipan ialah …",
+    "options": [
+      "Keterlibatan",
+      "Kerahasiaan",
+      "Kecepatan",
+      "Keseragaman"
+    ],
+    "answer": 0,
+    "explanation": "Warga berperan sebagai penyumbang pengetahuan.",
+    "rationales": [
+      "Warga berperan sebagai penyumbang pengetahuan.",
+      "Tidak ada larangan akses.",
+      "Tidak ada ukuran waktu.",
+      "Kedua sumber dapat berbeda."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-09",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 3,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "5",
+    "visual": null,
+    "prompt": "Apa padanan paling tepat bagi “pijakan” di sini?",
+    "options": [
+      "Hambatan",
+      "Putusan akhir",
+      "Sanggahan",
+      "Landasan"
+    ],
+    "answer": 3,
+    "explanation": "Temuan menyediakan dasar untuk tahap berikutnya.",
+    "rationales": [
+      "Riset justru mendapat dukungan.",
+      "Masih ada lanjutan.",
+      "Tidak ada bantahan.",
+      "Temuan menyediakan dasar untuk tahap berikutnya."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-10",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 4,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "5",
+    "visual": null,
+    "prompt": "Kata “relatif” dalam “relatif homogen” berfungsi untuk …",
+    "options": [
+      "Menegaskan kesamaan mutlak",
+      "Menentukan jumlah sampel",
+      "Membatasi derajat keseragaman",
+      "Menyatakan hubungan keluarga"
+    ],
+    "answer": 2,
+    "explanation": "Kesamaan dinyatakan secara nisbi sehingga tidak harus sempurna.",
+    "rationales": [
+      "Berlawanan dengan pembatas.",
+      "Tidak menunjukkan banyaknya.",
+      "Kesamaan dinyatakan secara nisbi sehingga tidak harus sempurna.",
+      "Bukan arti dalam konteks ini."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-11",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 2,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "6",
+    "visual": null,
+    "prompt": "Dalam konteks layanan, “kanal” berarti …",
+    "options": [
+      "Ruang arsip",
+      "Sarana penyampaian",
+      "Aliran irigasi",
+      "Daftar sanksi pelanggaran"
+    ],
+    "answer": 1,
+    "explanation": "Pengaduan memerlukan media komunikasi.",
+    "rationales": [
+      "Tujuannya menerima aduan.",
+      "Pengaduan memerlukan media komunikasi.",
+      "Makna fisik tidak sesuai.",
+      "Laporan baru akan ditelaah."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-12",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 3,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "6",
+    "visual": null,
+    "prompt": "Kata “mengendap” menyiratkan keluhan …",
+    "options": [
+      "Diumumkan terbuka",
+      "Terbukti tidak sah",
+      "Tidak diproses",
+      "Bertambah rinci"
+    ],
+    "answer": 2,
+    "explanation": "Penelaahan dan penerusan mencegah keluhan berhenti begitu saja.",
+    "rationales": [
+      "Publikasi tidak dibahas.",
+      "Belum ada keputusan.",
+      "Penelaahan dan penerusan mencegah keluhan berhenti begitu saja.",
+      "Tidak berkaitan dengan kelengkapan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-13",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 4,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "7",
+    "visual": null,
+    "prompt": "Makna “kritis” yang paling sesuai ialah …",
+    "options": [
+      "Dalam kondisi gawat",
+      "Menerima catatan apa adanya",
+      "Mencela semua pencatat",
+      "Menguji sumber"
+    ],
+    "answer": 3,
+    "explanation": "Tujuan pemeriksaan adalah melihat bagian yang mungkin terabaikan.",
+    "rationales": [
+      "Yang diterangkan adalah cara membaca.",
+      "Justru ada pemeriksaan.",
+      "Tidak ada penolakan menyeluruh.",
+      "Tujuan pemeriksaan adalah melihat bagian yang mungkin terabaikan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "03-14",
+    "subject": 1,
+    "topic": 3,
+    "difficulty": 3,
+    "competency": "Menafsirkan istilah",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "7",
+    "visual": null,
+    "prompt": "“Luput dari dokumen” paling dekat dengan …",
+    "options": [
+      "Tertulis tersirat secara pasti",
+      "Tidak terbantahkan",
+      "Tidak tercatat",
+      "Sudah diterbitkan"
+    ],
+    "answer": 2,
+    "explanation": "Kepentingan pencatat dapat menentukan informasi yang hilang dari arsip.",
+    "rationales": [
+      "Bisa sama sekali absen.",
+      "Tidak membahas kepastian.",
+      "Kepentingan pencatat dapat menentukan informasi yang hilang dari arsip.",
+      "Status terbit tidak dibahas."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-05",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 2,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "10",
+    "visual": null,
+    "prompt": "Pasangan “tidak hanya … tetapi juga …” menandakan …",
+    "options": [
+      "Penambahan fungsi",
+      "Pertentangan hasil",
+      "Penghapusan fungsi awal",
+      "Pilihan eksklusif"
+    ],
+    "answer": 0,
+    "explanation": "Dua layanan perpustakaan dinyatakan berlaku bersama.",
+    "rationales": [
+      "Dua layanan perpustakaan dinyatakan berlaku bersama.",
+      "Keduanya layanan.",
+      "Peminjaman tetap berlaku.",
+      "Keduanya dapat terjadi."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-06",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 3,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "10",
+    "visual": null,
+    "prompt": "Apa hubungan pelestarian suara warga dengan perawatan rekaman?",
+    "options": [
+      "Bantahan atas tindakan",
+      "Hasil dari tindakan",
+      "Definisi warga",
+      "Syarat sebelum perawatan"
+    ],
+    "answer": 1,
+    "explanation": "Penanda dengan demikian menghubungkan perawatan dengan dampaknya.",
+    "rationales": [
+      "Keduanya selaras.",
+      "Penanda dengan demikian menghubungkan perawatan dengan dampaknya.",
+      "Warga tidak didefinisikan.",
+      "Arah terbalik."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-07",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 3,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "11",
+    "visual": null,
+    "prompt": "Kata “misalnya” mengantar …",
+    "options": [
+      "Dampak berjalan kaki",
+      "Anggota dari suatu kategori",
+      "Penolakan gagasan",
+      "Satu-satunya pilihan"
+    ],
+    "answer": 1,
+    "explanation": "Ketapang disebut sebagai contoh pohon peneduh.",
+    "rationales": [
+      "Ketapang bukan dampak.",
+      "Ketapang disebut sebagai contoh pohon peneduh.",
+      "Tidak ada penyangkalan.",
+      "Contoh tidak bersifat eksklusif."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-08",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 4,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "11",
+    "visual": null,
+    "prompt": "Frasa “kondisi tersebut” secara khusus mengacu pada …",
+    "options": [
+      "Jenis pohon",
+      "Trotoar yang teduh",
+      "Jumlah warga",
+      "Kebiasaan menanam ketapang"
+    ],
+    "answer": 1,
+    "explanation": "Naungan pohon membantu menciptakan sifat tempat yang menjadi syarat berjalan.",
+    "rationales": [
+      "Pohon merupakan sarana.",
+      "Naungan pohon membantu menciptakan sifat tempat yang menjadi syarat berjalan.",
+      "Tidak ada jumlah tertentu.",
+      "Bukan kondisi yang mendahului."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-09",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 4,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "12",
+    "visual": null,
+    "prompt": "Fungsi kalimat kedua dalam uraian tentang indeks adalah …",
+    "options": [
+      "Menyamakan kedua konsep",
+      "Memberi contoh perbedaan",
+      "Membuktikan semua klinik mahal",
+      "Merumuskan perhitungan indeks"
+    ],
+    "answer": 1,
+    "explanation": "Klinik tersedia secara fisik tetapi belum tentu terjangkau secara ekonomi.",
+    "rationales": [
+      "Dua keadaan dibedakan.",
+      "Klinik tersedia secara fisik tetapi belum tentu terjangkau secara ekonomi.",
+      "Hanya contoh kemungkinan.",
+      "Tidak ada rumus."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-10",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 3,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "12",
+    "visual": null,
+    "prompt": "Pasangan yang menunjukkan kontras serupa dengan contoh klinik ialah …",
+    "options": [
+      "Toko tutup karena libur",
+      "Buku dan majalah dijual",
+      "Buku tersedia di toko tetapi terlalu mahal bagi murid",
+      "Buku pinjaman dibaca lalu dibuat rangkumannya"
+    ],
+    "answer": 2,
+    "explanation": "Keberadaan barang dan kemampuan membeli dibedakan.",
+    "rationales": [
+      "Hubungan sebab.",
+      "Penambahan.",
+      "Keberadaan barang dan kemampuan membeli dibedakan.",
+      "Urutan proses."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-11",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 2,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "13",
+    "visual": null,
+    "prompt": "Apa relasi setelah “guna” terhadap tindakan sebelumnya?",
+    "options": [
+      "Waktu kejadian",
+      "Tujuan",
+      "Hasil terukur",
+      "Syarat hukum"
+    ],
+    "answer": 1,
+    "explanation": "Mengurangi genangan ialah sasaran yang ingin dicapai.",
+    "rationales": [
+      "Tidak ada waktu.",
+      "Mengurangi genangan ialah sasaran yang ingin dicapai.",
+      "Tidak ada pengukuran.",
+      "Tidak ada aturan hukum."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-12",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 4,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "13",
+    "visual": null,
+    "prompt": "Kalimat lanjutan yang paling langsung mengembangkan gagasan terakhir tentang sumur ialah …",
+    "options": [
+      "Sebelum ada sumur, kota ini sudah memiliki sejarah panjang.",
+      "Hujan turun di berbagai pulau.",
+      "Warga menyukai taman baru.",
+      "Endapan perlu diangkat agar air tetap dapat meresap."
+    ],
+    "answer": 3,
+    "explanation": "Pengangkatan endapan menjelaskan bentuk pemeliharaan dan fungsinya.",
+    "rationales": [
+      "Beralih ke sejarah.",
+      "Cakupan bergeser.",
+      "Tidak membahas sumur.",
+      "Pengangkatan endapan menjelaskan bentuk pemeliharaan dan fungsinya."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-13",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 3,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "14",
+    "visual": null,
+    "prompt": "“Sebaliknya” menghubungkan dua situasi berdasarkan …",
+    "options": [
+      "Dampak yang berbeda",
+      "Urutan pengarsipan wajib",
+      "Kesamaan lama pencarian",
+      "Pengecualian tanggal"
+    ],
+    "answer": 0,
+    "explanation": "Kemudahan pencarian dibandingkan dengan hambatan susunan acak.",
+    "rationales": [
+      "Kemudahan pencarian dibandingkan dengan hambatan susunan acak.",
+      "Bukan prosedur.",
+      "Durasi berbeda.",
+      "Tidak mengecualikan tanggal tertentu."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "04-14",
+    "subject": 1,
+    "topic": 4,
+    "difficulty": 4,
+    "competency": "Menganalisis hubungan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "14",
+    "visual": null,
+    "prompt": "Pasangan hubungan yang sejajar dengan susunan acak dan pencarian lebih lama adalah …",
+    "options": [
+      "Laci dan lemari",
+      "Indeks dan daftar isi",
+      "Petunjuk kabur dan penafsiran lebih sulit",
+      "Penunjuk arah yang jelas dan pencarian lokasi lebih cepat"
+    ],
+    "answer": 2,
+    "explanation": "Kondisi pertama menghambat kegiatan kedua.",
+    "rationales": [
+      "Bagian dari keseluruhan.",
+      "Dua sarana sejajar.",
+      "Kondisi pertama menghambat kegiatan kedua.",
+      "Dampaknya memudahkan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-05",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 3,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Mengapa “Dalam laporan itu menjelaskan biaya riset” perlu diperbaiki?",
+    "options": [
+      "Kata riset tidak baku",
+      "Tidak ada subjek yang jelas",
+      "Kata biaya tidak dapat menjadi objek kalimat",
+      "Tidak ada predikat"
+    ],
+    "answer": 1,
+    "explanation": "Dalam laporan itu merupakan keterangan. Hilangkan dalam agar laporan menjadi subjek.",
+    "rationales": [
+      "Riset merupakan kata baku.",
+      "Dalam laporan itu merupakan keterangan. Hilangkan dalam agar laporan menjadi subjek.",
+      "Biaya riset ialah objek.",
+      "Menjelaskan adalah predikat."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-06",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 3,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Pilih penggunaan koma yang tepat untuk anak kalimat di awal.",
+    "options": [
+      "Ketika, air surut petugas memeriksa dermaga.",
+      "Ketika air, surut petugas memeriksa dermaga.",
+      "Ketika air surut, petugas memeriksa dermaga.",
+      "Ketika air surut petugas, memeriksa dermaga."
+    ],
+    "answer": 2,
+    "explanation": "Koma memisahkan anak kalimat pendahulu dari induknya.",
+    "rationales": [
+      "Memisahkan konjungsi dari klausa.",
+      "Memutus klausa pertama.",
+      "Koma memisahkan anak kalimat pendahulu dari induknya.",
+      "Memisahkan subjek dan predikat."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-07",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 2,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Bentuk baku yang sesuai untuk laporan penelitian adalah …",
+    "options": [
+      "Peneliti menganalisis resiko.",
+      "Peneliti menganalisa resiko.",
+      "Peneliti menganalisa risiko.",
+      "Peneliti menganalisis risiko."
+    ],
+    "answer": 3,
+    "explanation": "Analisis dan risiko adalah bentuk baku. Verba turunannya menganalisis.",
+    "rationales": [
+      "Vokal pada risiko keliru.",
+      "Kedua bentuk tidak baku.",
+      "Bentuk verba tidak baku.",
+      "Analisis dan risiko adalah bentuk baku. Verba turunannya menganalisis."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-08",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 4,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Kalimat yang mempertahankan makna “Hanya petugas yang boleh membuka arsip” adalah …",
+    "options": [
+      "Semua petugas wajib membuka arsip.",
+      "Petugas boleh membuka semua arsip.",
+      "Petugas di ruang itu hanya diizinkan untuk membuka arsip.",
+      "Siapa pun yang boleh membuka arsip merupakan petugas."
+    ],
+    "answer": 3,
+    "explanation": "Hanya membatasi pihak yang diizinkan, bukan jenis kegiatannya.",
+    "rationales": [
+      "Izin berubah menjadi kewajiban.",
+      "Menambahkan cakupan semua.",
+      "Membatasi kegiatan petugas.",
+      "Hanya membatasi pihak yang diizinkan, bukan jenis kegiatannya."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-09",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 3,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Manakah penulisan rincian yang tepat?",
+    "options": [
+      "Tim membawa: kompas, meteran, dan senter.",
+      "Tim membawa tiga alat: kompas, meteran, dan senter.",
+      "Tim membawa tiga alat: kompas meteran dan senter.",
+      "Tim membawa tiga alat, yaitu: kompas, meteran, dan senter."
+    ],
+    "answer": 1,
+    "explanation": "Klausa lengkap dapat diikuti titik dua dan rincian.",
+    "rationales": [
+      "Titik dua memisahkan predikat dari objek langsung.",
+      "Klausa lengkap dapat diikuti titik dua dan rincian.",
+      "Pemisah unsur hilang.",
+      "Penanda yaitu tidak perlu diikuti titik dua."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-10",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 3,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Revisi tepat atas “Karena jalan tertutup sehingga bus berputar” adalah …",
+    "options": [
+      "Jalan tertutup karena bus berputar.",
+      "Walaupun jalan tertutup, bus berputar.",
+      "Karena jalan tertutup, bus berputar.",
+      "Karena jalan tertutup, sehingga bus berputar."
+    ],
+    "answer": 2,
+    "explanation": "Satu penanda subordinasi menyisakan induk kalimat lengkap.",
+    "rationales": [
+      "Hubungan sebab dibalik.",
+      "Berubah menjadi konsesi.",
+      "Satu penanda subordinasi menyisakan induk kalimat lengkap.",
+      "Koma tidak memulihkan induk."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-11",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 4,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Bagaimana menyunting “Peneliti menemukan dua jenis baru serangga” agar jelas bahwa jenis serangganya yang baru?",
+    "options": [
+      "Dua peneliti menemukan jenis serangga.",
+      "Peneliti menemukan dua serangga yang baru menetas dari telur di laboratorium.",
+      "Peneliti baru menemukan dua jenis serangga.",
+      "Peneliti menemukan dua jenis baru dalam kelompok serangga."
+    ],
+    "answer": 3,
+    "explanation": "Keterangan belum dideskripsikan memperjelas kebaruan takson, bukan waktu penemuan saja.",
+    "rationales": [
+      "Bilangan bergeser ke pelaku.",
+      "Kebaruan individu.",
+      "Baru menerangkan menemukan.",
+      "Keterangan belum dideskripsikan memperjelas kebaruan takson, bukan waktu penemuan saja."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-12",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 2,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Kalimat dengan penggunaan huruf kapital nama geografis yang tepat ialah …",
+    "options": [
+      "Mereka menyeberangi Sungai Musi.",
+      "Mereka menyeberangi sungai Musi.",
+      "Mereka menyeberangi Sungai musi.",
+      "Mereka Menyeberangi Sungai Musi."
+    ],
+    "answer": 0,
+    "explanation": "Unsur jenis yang menjadi bagian nama diri ikut berkapital.",
+    "rationales": [
+      "Unsur jenis yang menjadi bagian nama diri ikut berkapital.",
+      "Unsur nama diri ditulis kecil.",
+      "Nama khusus ditulis kecil.",
+      "Verba tidak perlu kapital."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-13",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 4,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Dalam laporan disebutkan bahwa Nia meminta Tia membawa buku milik Nia. Kalimat mana yang menjaga pemilik buku tetap jelas?",
+    "options": [
+      "Nia meminta Tia membawa buku milik Nia.",
+      "Nia meminta Tia membawa bukunya.",
+      "Nia meminta Tia membawakan buku.",
+      "Nia meminta Tia membawa buku milik Tia."
+    ],
+    "answer": 0,
+    "explanation": "Pengulangan nama di sini mencegah dua rujukan yang mungkin.",
+    "rationales": [
+      "Pengulangan nama di sini mencegah dua rujukan yang mungkin.",
+      "Akhiran dapat merujuk dua orang.",
+      "Kepemilikan hilang.",
+      "Pemilik berubah."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "05-14",
+    "subject": 2,
+    "topic": 5,
+    "difficulty": 3,
+    "competency": "Menyunting kalimat",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Bentuk paling hemat tanpa mengubah arti “Pertemuan itu dimulai pada pukul 09.00 pagi hari” ialah …",
+    "options": [
+      "Pertemuan dimulai pagi hari.",
+      "Pertemuan itu akan dimulai besok pukul 09.00.",
+      "Pertemuan itu berlangsung sembilan jam.",
+      "Pertemuan itu dimulai pukul 09.00."
+    ],
+    "answer": 3,
+    "explanation": "Format 24 jam sudah menunjukkan pagi.",
+    "rationales": [
+      "Jam tepat hilang.",
+      "Menambah hari.",
+      "Waktu mulai menjadi durasi.",
+      "Format 24 jam sudah menunjukkan pagi."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-05",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 2,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "17",
+    "visual": null,
+    "prompt": "Kalimat yang mengganggu kesatuan prosedur pengomposan adalah …",
+    "options": [
+      "(1)",
+      "(4)",
+      "(2)",
+      "(3)"
+    ],
+    "answer": 3,
+    "explanation": "Harga tanah menyimpang dari proses pengolahan sampah.",
+    "rationales": [
+      "Menyiapkan bahan.",
+      "Menjelaskan pemanfaatan.",
+      "Menjelaskan tahap utama.",
+      "Harga tanah menyimpang dari proses pengolahan sampah."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-06",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 3,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "17",
+    "visual": null,
+    "prompt": "Usai menghapus kalimat sumbang, sisipan paling sesuai sebelum pemanfaatan kompos ialah …",
+    "options": [
+      "Warga membeli komposter sebelum memilah.",
+      "Campuran diaduk berkala selama penguraian.",
+      "Harga pupuk organik di pasar berubah setiap awal tahun.",
+      "Sayuran hasil panen lalu dijual."
+    ],
+    "answer": 1,
+    "explanation": "Menghubungkan pemasukan bahan dan kematangan kompos.",
+    "rationales": [
+      "Mundur ke tahap persiapan.",
+      "Menghubungkan pemasukan bahan dan kematangan kompos.",
+      "Tidak melanjutkan proses.",
+      "Melompati pemakaian kompos."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-07",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 3,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "18",
+    "visual": null,
+    "prompt": "Kalimat pengisi yang menyediakan acuan bagi “hasil penyalinan” adalah …",
+    "options": [
+      "Museum terletak di pelabuhan.",
+      "Catatan itu kemudian disalin.",
+      "Penulis juga melukis ombak.",
+      "Pelayaran berlangsung selama beberapa pekan."
+    ],
+    "answer": 1,
+    "explanation": "Proses menyalin menghasilkan naskah yang dirujuk.",
+    "rationales": [
+      "Belum ada salinan.",
+      "Proses menyalin menghasilkan naskah yang dirujuk.",
+      "Mengganti kegiatan.",
+      "Hanya durasi."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-08",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 4,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "18",
+    "visual": null,
+    "prompt": "Jika ternyata museum hanya menyimpan salinan, pernyataan tambahan mana yang melampaui informasi tentang naskah asli?",
+    "options": [
+      "Ada catatan yang disalin.",
+      "Lokasi naskah asli belum disebutkan.",
+      "Naskah asli pasti telah musnah.",
+      "Museum menyimpan naskah salinan."
+    ],
+    "answer": 2,
+    "explanation": "Lokasi salinan tidak membuktikan nasib naskah asli.",
+    "rationales": [
+      "Diperlukan oleh proses.",
+      "Benar sebagai batas informasi.",
+      "Lokasi salinan tidak membuktikan nasib naskah asli.",
+      "Sesuai premis."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-09",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 3,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "19",
+    "visual": null,
+    "prompt": "Urutan paling padu berdasarkan rujukan dan waktu ialah …",
+    "options": [
+      "2–3–1–4",
+      "1–2–3–4",
+      "2–1–4–3",
+      "2–1–3–4"
+    ],
+    "answer": 3,
+    "explanation": "Warga menjadi acuan mereka, kesepakatan mendahului penerapan lalu evaluasi.",
+    "rationales": [
+      "Jadwal diterapkan sebelum disepakati.",
+      "Mereka belum beracuan.",
+      "Evaluasi mendahului penerapan.",
+      "Warga menjadi acuan mereka, kesepakatan mendahului penerapan lalu evaluasi."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-10",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 2,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "19",
+    "visual": null,
+    "prompt": "Judul yang mencakup proses dari pertemuan warga sampai evaluasi adalah …",
+    "options": [
+      "Penyusunan dan Evaluasi Jadwal Jaga Warga",
+      "Sejarah Desa",
+      "Hari Pertama Bertugas",
+      "Keberhasilan Jadwal Jaga dalam Menurunkan Angka Kejahatan"
+    ],
+    "answer": 0,
+    "explanation": "Memuat kegiatan awal dan akhir dengan objek tepat.",
+    "rationales": [
+      "Memuat kegiatan awal dan akhir dengan objek tepat.",
+      "Terlalu luas.",
+      "Hanya satu hari.",
+      "Tidak ada data penurunan."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-11",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 3,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "20",
+    "visual": null,
+    "prompt": "Penanda akibat yang tepat sebelum “warga” adalah …",
+    "options": [
+      "Bahkan",
+      "Sementara itu",
+      "Sebaliknya",
+      "Oleh sebab itu"
+    ],
+    "answer": 3,
+    "explanation": "Penjadwalan merupakan respons atas penyusutan debit.",
+    "rationales": [
+      "Bukan penguatan derajat.",
+      "Menyatakan keserentakan.",
+      "Bukan dua keadaan berkebalikan.",
+      "Penjadwalan merupakan respons atas penyusutan debit."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-12",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 4,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "20",
+    "visual": null,
+    "prompt": "Revisi yang menjaga perbedaan antara debit masuk dan jumlah air tersimpan adalah …",
+    "options": [
+      "Danau kehilangan semua air.",
+      "Debit ke danau turun.",
+      "Warga berhenti mengambil air.",
+      "Cadangan air pasti berkurang sebesar separuh."
+    ],
+    "answer": 1,
+    "explanation": "Debit merupakan volume per waktu, bukan stok danau.",
+    "rationales": [
+      "Klaim total tanpa bukti.",
+      "Debit merupakan volume per waktu, bukan stok danau.",
+      "Giliran masih ada.",
+      "Besaran dan stok tidak diberikan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-13",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 3,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "21",
+    "visual": null,
+    "prompt": "Kalimat lanjutan paling relevan untuk menjelaskan variabel yang diukur adalah …",
+    "options": [
+      "Durasi membaca teks yang sama dicatat di kedua ruang.",
+      "Peserta memilih warna meja.",
+      "Lampu dibeli hari Minggu.",
+      "Luas setiap lantai gedung tempat kedua ruang berada kemudian dicatat."
+    ],
+    "answer": 0,
+    "explanation": "Durasi mengukur variabel hasil dengan bahan sebanding.",
+    "rationales": [
+      "Durasi mengukur variabel hasil dengan bahan sebanding.",
+      "Preferensi tidak diteliti.",
+      "Waktu pembelian tidak relevan.",
+      "Bukan ukuran membaca."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "06-14",
+    "subject": 2,
+    "topic": 6,
+    "difficulty": 4,
+    "competency": "Menyusun wacana",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "21",
+    "visual": null,
+    "prompt": "Penutup mana yang menghindari klaim hasil sebelum data waktu diperoleh?",
+    "options": [
+      "Lampu terang telah terbukti mempersingkat waktu membaca di kedua ruang.",
+      "Durasi membaca akan dibandingkan antarruang.",
+      "Tidak ada perbedaan waktu sama sekali.",
+      "Semua pembaca menyukai ruang gelap."
+    ],
+    "answer": 1,
+    "explanation": "Hanya menyatakan rencana analisis sesuai tujuan.",
+    "rationales": [
+      "Mendahului hasil.",
+      "Hanya menyatakan rencana analisis sesuai tujuan.",
+      "Memerlukan pengamatan.",
+      "Preferensi tidak diteliti."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-05",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 4,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Akar persamaan x² − 7x + 10 = 0 adalah p dan q. Berapa p² + q²?",
+    "options": [
+      "39",
+      "10",
+      "49",
+      "29"
+    ],
+    "answer": 3,
+    "explanation": "Akar 2 dan 5 memberi 4 + 25.",
+    "rationales": [
+      "Hanya mengurangi satu hasil kali.",
+      "Hasil kali akar.",
+      "Kuadrat jumlah.",
+      "Akar 2 dan 5 memberi 4 + 25."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-06",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 3,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Untuk f(x) = 2x + 3 dan g(x) = x², berapa g(f(−3))?",
+    "options": [
+      "−9",
+      "21",
+      "−3",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "f(−3) = −3, lalu kuadratkan.",
+    "rationales": [
+      "Kuadrat bilangan real tidak negatif.",
+      "Urutan komposisi terbalik.",
+      "Baru fungsi pertama.",
+      "f(−3) = −3, lalu kuadratkan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-07",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 4,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Berapa banyak bilangan bulat x yang memenuhi −2 < (3x − 1)/2 ≤ 7?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Kalikan dua dan tambah satu sehingga −3 < 3x ≤ 15. Bilangan 0 sampai 5 memenuhi.",
+    "rationales": [
+      "Melewatkan batas atas inklusif.",
+      "Mengikutkan −1.",
+      "Kalikan dua dan tambah satu sehingga −3 < 3x ≤ 15. Bilangan 0 sampai 5 memenuhi.",
+      "Memperlebar kedua batas."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-08",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 3,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Jika 2ᵃ = 8 dan 4ᵇ = 8, berapa a/b?",
+    "options": [
+      "0,5",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "a = 3 dan 2b = 3, jadi a dua kali b.",
+    "rationales": [
+      "Rasio terbalik.",
+      "Basis berbeda.",
+      "a = 3 dan 2b = 3, jadi a dua kali b.",
+      "Nilai a saja."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-09",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 5,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Berapakah bilangan bulat k terbesar agar persamaan x² − 6x + k = 0 mempunyai dua akar positif berbeda?",
+    "options": [
+      "7",
+      "10",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Diskriminan positif menuntut k < 9. Hasil kali positif dan jumlah 6 menjamin keduanya positif untuk 0 < k < 9.",
+    "rationales": [
+      "Memenuhi tetapi belum terbesar.",
+      "Akar tidak real.",
+      "Diskriminan positif menuntut k < 9. Hasil kali positif dan jumlah 6 menjamin keduanya positif untuk 0 < k < 9.",
+      "Akar kembar."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-10",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 3,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Jika 2u + v = 11 dan u − v = 1, berapa u + 2v?",
+    "options": [
+      "7",
+      "11",
+      "10",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Jumlahkan untuk mendapat 3u = 12. Maka u = 4 dan v = 3.",
+    "rationales": [
+      "Hanya u + v.",
+      "Mengulang ekspresi pertama.",
+      "Jumlahkan untuk mendapat 3u = 12. Maka u = 4 dan v = 3.",
+      "Dua kali u."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-11",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 4,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Parabola y = x² + bx + 7 memiliki sumbu simetri x = 2. Nilai minimumnya?",
+    "options": [
+      "2",
+      "3",
+      "−4",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Dari −b/2 = 2 diperoleh b = −4. Saat x = 2, y = 4 − 8 + 7.",
+    "rationales": [
+      "Absis titik puncak.",
+      "Dari −b/2 = 2 diperoleh b = −4. Saat x = 2, y = 4 − 8 + 7.",
+      "Itu koefisien b.",
+      "Nilai pada sumbu y."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-12",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 2,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Berapakah nilai mutlak selisih kedua solusi dari persamaan ∣2x − 5∣ = 7?",
+    "options": [
+      "7",
+      "6",
+      "14",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Dua cabang memberi x = 6 dan x = −1. Jaraknya 7.",
+    "rationales": [
+      "Dua cabang memberi x = 6 dan x = −1. Jaraknya 7.",
+      "Akar terbesar saja.",
+      "Belum membagi dengan 2.",
+      "Jumlah solusi."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-13",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 5,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Untuk x > 0, berapa nilai terkecil x + 16/x?",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Selisih terhadap 8 adalah (x − 4)²/x yang tidak negatif dan nol pada 4.",
+    "rationales": [
+      "Nilai x saat minimum.",
+      "Selisih terhadap 8 adalah (x − 4)²/x yang tidak negatif dan nol pada 4.",
+      "Bukan batas bawah terbesar.",
+      "Kedua suku positif dan tidak bersamaan mendekati nol."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "07-14",
+    "subject": 3,
+    "topic": 7,
+    "difficulty": 3,
+    "competency": "Menentukan nilai",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Garis tegak lurus 2x + y = 5 melalui (2, 4). Berapa ordinatnya ketika x = 8?",
+    "options": [
+      "−8",
+      "16",
+      "7",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Gradien awal −2 sehingga gradien tegak lurus 1/2. Tambah 6/2 pada 4.",
+    "rationales": [
+      "Memakai gradien awal.",
+      "Menggunakan gradien 2.",
+      "Gradien awal −2 sehingga gradien tegak lurus 1/2. Tambah 6/2 pada 4.",
+      "Gradien salah tanda."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-05",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 3,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Rata-rata kelas A berisi 20 siswa adalah 75, kelas B berisi 30 siswa adalah 85. Rata-rata gabungan?",
+    "options": [
+      "82",
+      "80",
+      "81",
+      "79"
+    ],
+    "answer": 2,
+    "explanation": "Jumlah nilai 1500 + 2550 dibagi 50.",
+    "rationales": [
+      "Terlalu membobot B.",
+      "Mengabaikan bobot.",
+      "Jumlah nilai 1500 + 2550 dibagi 50.",
+      "Bobot terbalik."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-06",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 4,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Dari 6 siswa termasuk Ira dan Jo, dua dipilih acak. Peluang tepat satu dari Ira dan Jo terpilih?",
+    "options": [
+      "9/15",
+      "1/15",
+      "8/15",
+      "4/15"
+    ],
+    "answer": 2,
+    "explanation": "Ada 15 pasangan. Pilih satu dari dua lalu satu dari empat lainnya.",
+    "rationales": [
+      "Termasuk keduanya.",
+      "Keduanya terpilih.",
+      "Ada 15 pasangan. Pilih satu dari dua lalu satu dari empat lainnya.",
+      "Hanya satu identitas tertentu."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-07",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 3,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Setiap data diubah dengan y = 3x − 7. Jika jangkauan awal 6, berapa jangkauan baru?",
+    "options": [
+      "18",
+      "11",
+      "25",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Konstanta hilang ketika maksimum dikurangi minimum. Selisih dikali 3.",
+    "rationales": [
+      "Konstanta hilang ketika maksimum dikurangi minimum. Selisih dikali 3.",
+      "Konstanta tidak mengubah jangkauan.",
+      "Menambah konstanta.",
+      "Mengabaikan faktor 3."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-08",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 4,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Sebuah kode memuat tiga angka berbeda dari 0, 1, 2, 3, 4 dan boleh diawali nol. Berapa kode berakhiran angka genap?",
+    "options": [
+      "36",
+      "75",
+      "60",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "Tiga pilihan akhir termasuk nol, lalu empat dan tiga pilihan untuk dua posisi lain.",
+    "rationales": [
+      "Tiga pilihan akhir termasuk nol, lalu empat dan tiga pilihan untuk dua posisi lain.",
+      "Mengizinkan pengulangan.",
+      "Tanpa syarat genap.",
+      "Nol terlewat sebagai akhiran."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-09",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 2,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Dari 40 data, tepat 12 kurang dari 60 dan 9 lebih dari 80. Berapa data dalam interval tertutup 60 hingga 80?",
+    "options": [
+      "28",
+      "31",
+      "21",
+      "19"
+    ],
+    "answer": 3,
+    "explanation": "Kurangi dua kelompok di luar interval dari 40.",
+    "rationales": [
+      "Hanya mengurangi kelompok bawah.",
+      "Hanya mengurangi kelompok atas.",
+      "Jumlah di luar.",
+      "Kurangi dua kelompok di luar interval dari 40."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-10",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 5,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Peluang A terjadi 0,6 dan B terjadi 0,7. Tanpa asumsi independensi, berapa nilai terkecil peluang keduanya terjadi?",
+    "options": [
+      "0,6",
+      "0",
+      "0,42",
+      "0,3"
+    ],
+    "answer": 3,
+    "explanation": "Gabungan paling besar 1, sehingga irisan minimal 1,3 − 1. Dapat dicapai bila gabungan seluruh ruang sampel.",
+    "rationales": [
+      "Batas maksimum.",
+      "Jumlah peluang melebihi satu.",
+      "Memerlukan independensi.",
+      "Gabungan paling besar 1, sehingga irisan minimal 1,3 − 1. Dapat dicapai bila gabungan seluruh ruang sampel."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-11",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 3,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Tiga koin adil independen dilempar. Peluang paling sedikit satu gambar?",
+    "options": [
+      "3/8",
+      "1/2",
+      "7/8",
+      "1/8"
+    ],
+    "answer": 2,
+    "explanation": "Komplemennya tiga angka dengan peluang (1/2)³.",
+    "rationales": [
+      "Tepat satu gambar.",
+      "Hanya satu koin.",
+      "Komplemennya tiga angka dengan peluang (1/2)³.",
+      "Tanpa gambar."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-12",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 4,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Median data 2, 4, 7, 9, 15 setelah ditambah satu nilai x menjadi 8. Jika x bilangan bulat, nilai terkecil x?",
+    "options": [
+      "10",
+      "8",
+      "7",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Dua nilai tengah harus 7 dan 9 sehingga tambahan minimal 9.",
+    "rationales": [
+      "Cukup tetapi bukan minimum.",
+      "Median 7,5.",
+      "Median 7.",
+      "Dua nilai tengah harus 7 dan 9 sehingga tambahan minimal 9."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-13",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 3,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Di antara 50 pembaca, 28 menyukai A, 25 menyukai B dan 10 menyukai keduanya. Peluang pembaca acak tidak menyukai keduanya sama sekali?",
+    "options": [
+      "43/50",
+      "3/50",
+      "10/50",
+      "7/50"
+    ],
+    "answer": 3,
+    "explanation": "Gabungan 28 + 25 − 10 = 43. Tersisa 7.",
+    "rationales": [
+      "Menyukai minimal satu.",
+      "Hanya selisih total mentah.",
+      "Ini irisan.",
+      "Gabungan 28 + 25 − 10 = 43. Tersisa 7."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "08-14",
+    "subject": 3,
+    "topic": 8,
+    "difficulty": 4,
+    "competency": "Menafsirkan data",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": null,
+    "visual": null,
+    "prompt": "Dari kartu bernomor 1 sampai 12 dipilih satu secara acak. Diketahui nomornya kelipatan 2 atau 3. Peluang juga kelipatan 4?",
+    "options": [
+      "3/10",
+      "1/4",
+      "3/8",
+      "1/2"
+    ],
+    "answer": 2,
+    "explanation": "Himpunan bersyarat berisi 6 + 4 − 2 = 8 kartu. Nomor 4, 8, 12 memenuhi.",
+    "rationales": [
+      "Kelipatan 6 terhitung dua kali.",
+      "Memakai semua kartu sebagai penyebut.",
+      "Himpunan bersyarat berisi 6 + 4 − 2 = 8 kartu. Nomor 4, 8, 12 memenuhi.",
+      "Hanya memakai kartu genap sebagai penyebut."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-05",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 3,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "24",
+    "visual": null,
+    "prompt": "Pernyataan paling kuat yang didukung pemantauan karang adalah …",
+    "options": [
+      "Semua karang timur mati",
+      "Perubahan suhu menjadi satu-satunya pemicu pemutihan",
+      "Pelabuhan tidak berpengaruh",
+      "Pemutihan dan suhu meningkat bersamaan"
+    ],
+    "answer": 3,
+    "explanation": "Pengamatan menunjukkan perubahan searah, sedangkan penyebab belum terisolasi.",
+    "rationales": [
+      "Pemutihan tidak identik dengan kematian.",
+      "Ada perubahan lain.",
+      "Belum diuji.",
+      "Pengamatan menunjukkan perubahan searah, sedangkan penyebab belum terisolasi."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-06",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 4,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "24",
+    "visual": null,
+    "prompt": "Perbandingan yang membantu menilai peran lokal kekeruhan ialah …",
+    "options": [
+      "Suhu dua hari acak di timur",
+      "Jumlah sensor suhu yang digunakan setiap musim di seluruh sisi pulau tanpa data kejernihan",
+      "Jumlah kapal dan harga tiket",
+      "Perubahan pemutihan sisi timur dan sisi jernih dengan kenaikan suhu sebanding"
+    ],
+    "answer": 3,
+    "explanation": "Perubahan antarwilayah dengan paparan suhu serupa membantu menguji peran kekeruhan.",
+    "rationales": [
+      "Tidak membandingkan kejernihan.",
+      "Mengukur upaya pengamatan saja.",
+      "Tidak mengukur pemutihan.",
+      "Perubahan antarwilayah dengan paparan suhu serupa membantu menguji peran kekeruhan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-07",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 4,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "24",
+    "visual": null,
+    "prompt": "Anggap sensor musim pertama akurat. Jika sensor musim kedua selalu membaca 1 °C terlalu tinggi, data apa yang diperlukan untuk menguji kenaikan suhu setelah koreksi?",
+    "options": [
+      "Merek kapal",
+      "Selisih suhu terukur terhadap acuan musim pertama yang akurat",
+      "Luas pelabuhan",
+      "Selisih jumlah karang putih antara lokasi dekat dan jauh dari pelabuhan"
+    ],
+    "answer": 1,
+    "explanation": "Kenaikan nyata tetap positif bila selisih terukur melampaui bias 1 °C.",
+    "rationales": [
+      "Tidak terkait koreksi.",
+      "Kenaikan nyata tetap positif bila selisih terukur melampaui bias 1 °C.",
+      "Tidak mengukur bias.",
+      "Tidak memberi suhu."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-08",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 2,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "25",
+    "visual": "25",
+    "prompt": "Untuk sumber tunggal 250 Hz, bahan apa yang memberi peredaman lebih besar?",
+    "options": [
+      "Tidak ada peredaman",
+      "Q",
+      "P",
+      "Keduanya setara"
+    ],
+    "answer": 1,
+    "explanation": "Penurunan 7 dB lebih besar daripada 3 dB pada P.",
+    "rationales": [
+      "Keduanya positif.",
+      "Penurunan 7 dB lebih besar daripada 3 dB pada P.",
+      "Nilai lebih kecil.",
+      "Setara pada 500 Hz."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-09",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 4,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "25",
+    "visual": "25",
+    "prompt": "Mengapa pernyataan “P paling baik untuk semua frekuensi” tidak tepat?",
+    "options": [
+      "Q lebih efektif pada 250 Hz",
+      "Q selalu lebih baik",
+      "P memperkuat bunyi pada 1000 Hz",
+      "P tidak diuji pada 500 Hz"
+    ],
+    "answer": 0,
+    "explanation": "Satu frekuensi dengan hasil berlawanan cukup menyangkal klaim universal.",
+    "rationales": [
+      "Satu frekuensi dengan hasil berlawanan cukup menyangkal klaim universal.",
+      "Salah pada 1000 Hz.",
+      "Penurunan justru terbesar.",
+      "Ada hasil 6 dB."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-10",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 3,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "25",
+    "visual": "25",
+    "prompt": "Untuk memperluas kesimpulan ke 2000 Hz, tindakan terbaik ialah …",
+    "options": [
+      "Uji ulang pada 2000 Hz dengan susunan sama",
+      "Ambil nilai tengah tabel",
+      "Ubah posisi mikrofon hanya untuk Q",
+      "Kalikan dua setiap nilai peredaman pada 1000 Hz"
+    ],
+    "answer": 0,
+    "explanation": "Tren dari tiga frekuensi tidak menjamin perilaku di luar rentang.",
+    "rationales": [
+      "Tren dari tiga frekuensi tidak menjamin perilaku di luar rentang.",
+      "Tidak mengukur frekuensi baru.",
+      "Menambah perancu.",
+      "Hubungan linear belum diketahui."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-11",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 3,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "26",
+    "visual": null,
+    "prompt": "Mana yang merupakan hipotesis fungsional dalam laporan daun?",
+    "options": [
+      "Daun ternaung rata-rata lebih lebar",
+      "Luas membantu menangkap cahaya",
+      "Daun diukur siang hari",
+      "Sampel dari satu pohon"
+    ],
+    "answer": 1,
+    "explanation": "Fungsi diajukan sebagai dugaan, sedangkan lebar merupakan hasil ukur.",
+    "rationales": [
+      "Observasi.",
+      "Fungsi diajukan sebagai dugaan, sedangkan lebar merupakan hasil ukur.",
+      "Prosedur.",
+      "Desain."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-12",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 4,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "26",
+    "visual": null,
+    "prompt": "Apa keterbatasan penggunaan satu pohon bagi kesimpulan lintas pohon?",
+    "options": [
+      "Pengukuran pasti salah",
+      "Variasi antarpohon luput",
+      "Tidak ada daun ternaung",
+      "Dalam satu pohon semua daun pasti identik"
+    ],
+    "answer": 1,
+    "explanation": "Banyak daun pada satu pohon tetap berbagi kondisi dan ciri individu yang sama.",
+    "rationales": [
+      "Keterbatasan generalisasi bukan kesalahan alat.",
+      "Banyak daun pada satu pohon tetap berbagi kondisi dan ciri individu yang sama.",
+      "Ada kelompok ternaung.",
+      "Teks mencatat perbedaan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-13",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 3,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "26",
+    "visual": null,
+    "prompt": "Mana indikator paling langsung untuk menguji apakah laju fotosintesis bersih daun ternaung lebih tinggi per satuan luas?",
+    "options": [
+      "Jumlah ranting per meter batang pada bagian ternaung dan bagian yang terkena cahaya",
+      "Serapan bersih CO₂ per luas per waktu dalam kondisi terkontrol",
+      "Lebar daun saja",
+      "Warna batang"
+    ],
+    "answer": 1,
+    "explanation": "Pertukaran gas per luas memberi ukuran fungsional yang sesuai dengan klaim.",
+    "rationales": [
+      "Bukan laju.",
+      "Pertukaran gas per luas memberi ukuran fungsional yang sesuai dengan klaim.",
+      "Tidak menunjukkan laju per luas.",
+      "Bukan pertukaran gas."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "09-14",
+    "subject": 4,
+    "topic": 9,
+    "difficulty": 5,
+    "competency": "Menilai metode",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "26",
+    "visual": null,
+    "prompt": "Bila lebar rata-rata lebih besar, mengapa luas rata-rata belum tentu lebih besar?",
+    "options": [
+      "Lebar selalu sama dengan luas",
+      "Rata-rata hanya berlaku untuk panjang",
+      "Daun selalu berbentuk persegi",
+      "Luas juga bergantung pada bentuk"
+    ],
+    "answer": 3,
+    "explanation": "Daun lebar tetapi pendek dapat memiliki luas kecil. Lebar saja tidak menentukan bidang.",
+    "rationales": [
+      "Dimensi berbeda.",
+      "Rata-rata juga berlaku pada luas.",
+      "Asumsi tanpa bukti.",
+      "Daun lebar tetapi pendek dapat memiliki luas kecil. Lebar saja tidak menentukan bidang."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-05",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 3,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "29",
+    "visual": null,
+    "prompt": "Jika pompa membutuhkan 12 kWh sepanjang malam, energi minimum yang harus masuk ke baterai ialah …",
+    "options": [
+      "15 kWh",
+      "14 kWh",
+      "9,6 kWh",
+      "12 kWh"
+    ],
+    "answer": 0,
+    "explanation": "Energi keluar 0,8 kali masukan. Maka 12 dibagi 0,8.",
+    "rationales": [
+      "Energi keluar 0,8 kali masukan. Maka 12 dibagi 0,8.",
+      "Susut bukan dua unit tetap.",
+      "Arah konversi terbalik.",
+      "Mengabaikan susut."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-06",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 4,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "29",
+    "visual": null,
+    "prompt": "Mengalihkan sebagian pemompaan ke siang tanpa melalui baterai mengurangi kebutuhan produksi energi jika faktor lain tetap. Mengapa?",
+    "options": [
+      "Perubahan jadwal otomatis meningkatkan efisiensi baterai",
+      "Kebutuhan air pasti berkurang",
+      "Sebagian energi tidak lagi melewati proses penyimpanan yang merugi",
+      "Panel menghasilkan energi pada malam hari"
+    ],
+    "answer": 2,
+    "explanation": "Untuk keluaran sama, jalur langsung menghindari rugi 20% masukan baterai.",
+    "rationales": [
+      "Rasio diasumsikan tetap.",
+      "Jadwal bukan volume.",
+      "Untuk keluaran sama, jalur langsung menghindari rugi 20% masukan baterai.",
+      "Tidak sesuai model."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-07",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 3,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "29",
+    "visual": null,
+    "prompt": "Jika masukan dibatasi 10 kWh per hari, berapa kekurangan terhadap kebutuhan malam 12 kWh pada hari pertama?",
+    "options": [
+      "2 kWh",
+      "0 kWh",
+      "8 kWh",
+      "4 kWh"
+    ],
+    "answer": 3,
+    "explanation": "Dari 10 masuk hanya 8 tersedia. Kekurangan 12 − 8.",
+    "rationales": [
+      "Mengabaikan susut.",
+      "Baterai awal kosong.",
+      "Energi tersedia.",
+      "Dari 10 masuk hanya 8 tersedia. Kekurangan 12 − 8."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-08",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 2,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "30",
+    "visual": null,
+    "prompt": "Apa risiko warna hijau pada versi lama?",
+    "options": [
+      "Semua ruas otomatis macet",
+      "Tidak ada data dianggap lancar",
+      "Baterai ponsel selalu habis",
+      "Semua jalan ditutup"
+    ],
+    "answer": 1,
+    "explanation": "Dua keadaan berbeda diberi tanda visual sama.",
+    "rationales": [
+      "Tampilan bukan kondisi jalan.",
+      "Dua keadaan berbeda diberi tanda visual sama.",
+      "Tidak ada informasi daya.",
+      "Tidak ada penutupan."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-09",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 3,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "30",
+    "visual": null,
+    "prompt": "Perbaikan tampilan paling langsung untuk mengatasi ambiguitas peta adalah …",
+    "options": [
+      "Beri pola khusus dan legenda untuk ruas tanpa data",
+      "Ubah semua hijau menjadi biru",
+      "Pertebal garis untuk semua ruas yang semula berwarna hijau",
+      "Hapus legenda"
+    ],
+    "answer": 0,
+    "explanation": "Status ketersediaan dibedakan dari nilai kepadatan.",
+    "rationales": [
+      "Status ketersediaan dibedakan dari nilai kepadatan.",
+      "Dua makna masih sama.",
+      "Tidak membedakan status.",
+      "Informasi makin sedikit."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-10",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 4,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "30",
+    "visual": null,
+    "prompt": "Bahkan saat jaringan stabil, apa yang menghambat keterwakilan peta terhadap seluruh kendaraan?",
+    "options": [
+      "Warna hijau ada di legenda",
+      "Sampel terbatas pada pengguna aktif",
+      "Peta memuat beberapa ruas",
+      "Semua kendaraan pasti memakai aplikasi"
+    ],
+    "answer": 1,
+    "explanation": "Rute kendaraan nonpengguna mungkin berbeda secara sistematis.",
+    "rationales": [
+      "Ini masalah tampilan.",
+      "Rute kendaraan nonpengguna mungkin berbeda secara sistematis.",
+      "Banyak ruas tidak otomatis bias.",
+      "Tidak dinyatakan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-11",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 3,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "31",
+    "visual": "31",
+    "prompt": "Bagaimana perubahan rasio energi dari Mei ke Juni?",
+    "options": [
+      "Turun dari 1,5 ke 1,4",
+      "Tetap",
+      "Turun dari 50 ke 48",
+      "Naik dari 1,4 ke 1,5"
+    ],
+    "answer": 0,
+    "explanation": "Bagi 150 dengan 100 dan 168 dengan 120.",
+    "rationales": [
+      "Bagi 150 dengan 100 dan 168 dengan 120.",
+      "Penyebut juga berubah.",
+      "Ini selisih energi.",
+      "Urutan bulan terbalik."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-12",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 4,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "31",
+    "visual": "31",
+    "prompt": "Apa kritik tepat atas klaim bahwa rasio yang membaik membuktikan konsumsi total turun?",
+    "options": [
+      "Rasio tidak berubah",
+      "Komputasi tetap",
+      "Energi pendukung nol",
+      "Total justru meningkat 18 MWh"
+    ],
+    "answer": 3,
+    "explanation": "Rasio menurun karena komputasi tumbuh lebih cepat, tetapi total 168 melebihi 150.",
+    "rationales": [
+      "Turun 0,1.",
+      "Naik 20.",
+      "Masih 48.",
+      "Rasio menurun karena komputasi tumbuh lebih cepat, tetapi total 168 melebihi 150."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-13",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 3,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "31",
+    "visual": "31",
+    "prompt": "Jika energi pendukung adalah selisih kedua kolom, berapa perubahannya?",
+    "options": [
+      "Naik 18 MWh",
+      "Turun 18 MWh",
+      "Naik 20 MWh",
+      "Turun 2 MWh"
+    ],
+    "answer": 3,
+    "explanation": "Dari 150 − 100 = 50 menjadi 168 − 120 = 48.",
+    "rationales": [
+      "Perubahan total.",
+      "Arah dan ukuran keliru.",
+      "Perubahan komputasi.",
+      "Dari 150 − 100 = 50 menjadi 168 − 120 = 48."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "10-14",
+    "subject": 4,
+    "topic": 10,
+    "difficulty": 5,
+    "competency": "Mengevaluasi informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "31",
+    "visual": "31",
+    "prompt": "Data tambahan mana yang diperlukan untuk menilai apakah energi total per tugas komputasi setara turun?",
+    "options": [
+      "Nomor seri pendingin",
+      "Luas kantor administrasi",
+      "Banyak tugas setara yang selesai per bulan",
+      "Tarif listrik tiap bulan untuk perangkat komputasi"
+    ],
+    "answer": 2,
+    "explanation": "Efisiensi per keluaran memerlukan penyebut berupa pekerjaan yang selesai, bukan hanya energi perangkat.",
+    "rationales": [
+      "Tidak mengukur tugas.",
+      "Bukan keluaran.",
+      "Efisiensi per keluaran memerlukan penyebut berupa pekerjaan yang selesai, bukan hanya energi perangkat.",
+      "Untuk biaya, bukan energi per tugas."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-05",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 3,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "34",
+    "visual": null,
+    "prompt": "Strategi membaca yang memanfaatkan kedua sumber sejarah itu adalah …",
+    "options": [
+      "Bandingkan penerima manfaat dan penanggung biaya",
+      "Utamakan berita koran sebab penerbitan cetak menjamin objektivitas",
+      "Abaikan konteks penulis",
+      "Buang surat karena pribadi"
+    ],
+    "answer": 0,
+    "explanation": "Dua pengalaman dapat bersamaan dan membantu menilai distribusi dampak.",
+    "rationales": [
+      "Dua pengalaman dapat bersamaan dan membantu menilai distribusi dampak.",
+      "Bentuk cetak tidak menjamin netralitas.",
+      "Konteks penting bagi sudut pandang.",
+      "Sifat pribadi juga memberi bukti pengalaman."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-06",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 4,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "34",
+    "visual": null,
+    "prompt": "Apa yang tidak dapat disimpulkan dari kesamaan tahun kedua sumber?",
+    "options": [
+      "Keduanya dibuat dalam tahun yang sama",
+      "Keduanya dapat dibandingkan sebagai tulisan sezaman",
+      "Kedua penulis merupakan saksi langsung",
+      "Sumbernya berlainan bentuk"
+    ],
+    "answer": 2,
+    "explanation": "Keserentakan penulisan tidak membuktikan kehadiran langsung.",
+    "rationales": [
+      "Dinyatakan.",
+      "Periode berdekatan mendukung perbandingan.",
+      "Keserentakan penulisan tidak membuktikan kehadiran langsung.",
+      "Surat pribadi dan koran berbeda."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-07",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 3,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "34",
+    "visual": null,
+    "prompt": "Bukti tambahan yang paling relevan untuk memeriksa skala kehilangan lahan ialah …",
+    "options": [
+      "Harga kertas koran",
+      "Daftar asal dan tujuan penumpang pada hari peresmian jalur",
+      "Warna lokomotif",
+      "Peta perubahan persil dan arsip pembebasan lahan"
+    ],
+    "answer": 3,
+    "explanation": "Batas persil dan catatan transaksi memungkinkan perkiraan luas terdampak.",
+    "rationales": [
+      "Tidak mengukur lahan.",
+      "Mengukur pengguna.",
+      "Tidak mengukur bidang lahan.",
+      "Batas persil dan catatan transaksi memungkinkan perkiraan luas terdampak."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-08",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 3,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "35",
+    "visual": null,
+    "prompt": "Masalah partisipasi apa yang tergambar di kampung itu?",
+    "options": [
+      "Akses resmi berbeda dari akses praktis",
+      "Tidak ada warga yang mengusulkan",
+      "Semua pekerja dilarang",
+      "Pensiunan tidak hadir"
+    ],
+    "answer": 0,
+    "explanation": "Jam rapat dapat menghambat warga yang sedang bekerja meski undangan terbuka.",
+    "rationales": [
+      "Jam rapat dapat menghambat warga yang sedang bekerja meski undangan terbuka.",
+      "Ada usulan tercatat.",
+      "Undangan terbuka.",
+      "Usulan mereka dominan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-09",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 4,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "35",
+    "visual": null,
+    "prompt": "Desain evaluasi paling tepat untuk melihat apakah pengajuan tertulis memperluas partisipasi pekerja adalah …",
+    "options": [
+      "Bandingkan jumlah pensiunan yang tinggal di kampung dari tahun ke tahun",
+      "Hitung lembar kertas terpakai",
+      "Bandingkan proporsi pekerja yang mengajukan usulan sebelum dan sesudah pada periode sebanding",
+      "Catat biaya listrik rapat"
+    ],
+    "answer": 2,
+    "explanation": "Ukuran ini langsung menangkap keterlibatan kelompok sasaran.",
+    "rationales": [
+      "Bukan sasaran.",
+      "Bukan jumlah pekerja.",
+      "Ukuran ini langsung menangkap keterlibatan kelompok sasaran.",
+      "Bukan keterlibatan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-10",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 5,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "35",
+    "visual": null,
+    "prompt": "Mengapa dominasi usulan pensiunan belum membuktikan bahwa mayoritas peserta rapat adalah pensiunan?",
+    "options": [
+      "Pensiunan pasti lebih sedikit",
+      "Usulan pasti anonim",
+      "Satu orang bisa mengusulkan berkali-kali",
+      "Setiap peserta wajib satu usulan"
+    ],
+    "answer": 2,
+    "explanation": "Unit hitung usulan berbeda dari unit hitung orang.",
+    "rationales": [
+      "Tidak ada daftar hadir.",
+      "Tidak disebut.",
+      "Unit hitung usulan berbeda dari unit hitung orang.",
+      "Tidak ada ketentuan demikian."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-11",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 2,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "36",
+    "visual": null,
+    "prompt": "Prioritas utama edisi kedua puisi ialah …",
+    "options": [
+      "Kesamaan bunyi",
+      "Penghapusan teks sumber",
+      "Urutan citraan",
+      "Pemendekan bait"
+    ],
+    "answer": 2,
+    "explanation": "Urutan dipertahankan dengan mengorbankan pola bunyi.",
+    "rationales": [
+      "Justru dilepas.",
+      "Keduanya menyertakan sumber.",
+      "Urutan dipertahankan dengan mengorbankan pola bunyi.",
+      "Tidak disebutkan."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-12",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 4,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "36",
+    "visual": null,
+    "prompt": "Untuk menguji dampak urutan citraan saja pada pemahaman, mengapa perbandingan dua edisi belum ideal?",
+    "options": [
+      "Keduanya mempertahankan irama",
+      "Keduanya menyertakan teks sumber",
+      "Puisi tidak memiliki citraan",
+      "Pola bunyi juga berubah"
+    ],
+    "answer": 3,
+    "explanation": "Dua ciri berubah bersamaan sehingga peran masing-masing sulit dipisahkan.",
+    "rationales": [
+      "Hanya edisi pertama.",
+      "Ciri ini sama.",
+      "Teks membahas citraan.",
+      "Dua ciri berubah bersamaan sehingga peran masing-masing sulit dipisahkan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-13",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 3,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "36",
+    "visual": null,
+    "prompt": "Apa manfaat utama menyertakan teks sumber bagi pembaca yang menguasai kedua bahasa?",
+    "options": [
+      "Menjamin kedua edisi identik",
+      "Menghapus kebutuhan interpretasi",
+      "Menentukan jumlah pembeli",
+      "Memungkinkan pemeriksaan langsung keputusan penerjemahan"
+    ],
+    "answer": 3,
+    "explanation": "Urutan dan bunyi dapat dibandingkan dengan sumber.",
+    "rationales": [
+      "Ada perbedaan nyata.",
+      "Perbandingan tetap memerlukan interpretasi.",
+      "Tidak ada data pasar.",
+      "Urutan dan bunyi dapat dibandingkan dengan sumber."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "11-14",
+    "subject": 4,
+    "topic": 11,
+    "difficulty": 4,
+    "competency": "Menghubungkan bukti",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "36",
+    "visual": null,
+    "prompt": "Penilaian yang paling sesuai untuk membandingkan mutu dua terjemahan itu ialah …",
+    "options": [
+      "Keduanya pasti gagal",
+      "Pilih edisi pertama untuk semua tujuan",
+      "Tentukan dulu kriteria kesetiaan",
+      "Pilih edisi kedua karena lebih baru"
+    ],
+    "answer": 2,
+    "explanation": "Keunggulan bergantung pada prioritas irama atau susunan citraan.",
+    "rationales": [
+      "Masing-masing mempertahankan aspek berbeda.",
+      "Mengabaikan kebutuhan pembaca.",
+      "Keunggulan bergantung pada prioritas irama atau susunan citraan.",
+      "Urutan publikasi tidak menentukan mutu."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-05",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 3,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "39",
+    "visual": null,
+    "prompt": "What is the central innovation of the atlas?",
+    "options": [
+      "It predicts storms for fishers.",
+      "It replaces maps with interviews.",
+      "It maps tidal changes.",
+      "It removes inlets from maps."
+    ],
+    "answer": 2,
+    "explanation": "Dua gambar tiap teluk menunjukkan perubahan garis pantai.",
+    "rationales": [
+      "Badai tidak dibahas.",
+      "Atlas tetap mencetak peta.",
+      "Dua gambar tiap teluk menunjukkan perubahan garis pantai.",
+      "Inlet digambar dua kali."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-06",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 4,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "39",
+    "visual": null,
+    "prompt": "Why are fishers introduced before the new atlas?",
+    "options": [
+      "They measured printing costs.",
+      "They provided financial support for the atlas.",
+      "They rejected all navigation.",
+      "Their observations expose a limitation of a fixed outline."
+    ],
+    "answer": 3,
+    "explanation": "Pengamatan pasang surut menjelaskan perlunya dua representasi.",
+    "rationales": [
+      "Tidak dibahas.",
+      "Pendanaan tidak disebut.",
+      "Tidak ada penolakan.",
+      "Pengamatan pasang surut menjelaskan perlunya dua representasi."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-07",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 3,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "39",
+    "visual": null,
+    "prompt": "In context, “making room for” most nearly means …",
+    "options": [
+      "postponing",
+      "measuring the size of",
+      "accommodating",
+      "evicting"
+    ],
+    "answer": 2,
+    "explanation": "Atlas mengakomodasi dua kepentingan dalam representasinya.",
+    "rationales": [
+      "Tidak ada penundaan.",
+      "Bukan ukuran fisik.",
+      "Atlas mengakomodasi dua kepentingan dalam representasinya.",
+      "Berlawanan dengan menyertakan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-08",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 3,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "40",
+    "visual": null,
+    "prompt": "Which summary best represents the school’s decision?",
+    "options": [
+      "It restored guidance while keeping scores.",
+      "It abandoned scores and returned to comments alone.",
+      "It discouraged questions by closing classes.",
+      "It required lengthy reports."
+    ],
+    "answer": 0,
+    "explanation": "Kebijakan akhir menyeimbangkan nilai dan kebutuhan akan petunjuk.",
+    "rationales": [
+      "Kebijakan akhir menyeimbangkan nilai dan kebutuhan akan petunjuk.",
+      "Nilai tetap ada.",
+      "Tidak ada penutupan.",
+      "Komentar singkat."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-09",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 4,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "40",
+    "visual": null,
+    "prompt": "What role does the reference to teachers finishing earlier play?",
+    "options": [
+      "It acknowledges a benefit before presenting a drawback.",
+      "It describes the final feedback format.",
+      "It proves students learned faster.",
+      "It denies the policy saved time."
+    ],
+    "answer": 0,
+    "explanation": "Efisiensi diakui sebelum kebutuhan murid dibahas.",
+    "rationales": [
+      "Efisiensi diakui sebelum kebutuhan murid dibahas.",
+      "Format akhir di kalimat terakhir.",
+      "Yang lebih cepat adalah guru.",
+      "Justru mendukung penghematan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-10",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 2,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "40",
+    "visual": null,
+    "prompt": "What does “one next step” emphasize?",
+    "options": [
+      "Actionable advice",
+      "An extra school year",
+      "A final ranking",
+      "A time limit on marking"
+    ],
+    "answer": 0,
+    "explanation": "Langkah berikutnya memberi arahan yang dapat dilakukan siswa.",
+    "rationales": [
+      "Langkah berikutnya memberi arahan yang dapat dilakukan siswa.",
+      "Tidak terkait lama sekolah.",
+      "Bukan peringkat.",
+      "Bukan batas waktu."
+    ],
+    "seconds": 59,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-11",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 3,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "41",
+    "visual": null,
+    "prompt": "What is the author primarily explaining in the market passage?",
+    "options": [
+      "How prices are fixed",
+      "Why traders prefer one language over the others",
+      "Why repeated recordings capture change better than a single sample",
+      "Where to build a new market"
+    ],
+    "answer": 2,
+    "explanation": "Perubahan suara sepanjang hari mendasari pengambilan berkala.",
+    "rationales": [
+      "Harga hanya disebut sebagai seruan.",
+      "Tidak ada perbandingan pilihan.",
+      "Perubahan suara sepanjang hari mendasari pengambilan berkala.",
+      "Bukan rencana lokasi."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-12",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 4,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "41",
+    "visual": null,
+    "prompt": "Why contrast the scene before dawn with the scene at seven?",
+    "options": [
+      "To show variation at one site",
+      "To establish an exact closing time",
+      "To compare distant markets",
+      "To prove all traders arrive together"
+    ],
+    "answer": 0,
+    "explanation": "Dua waktu di pasar yang sama menunjukkan perubahan suasana.",
+    "rationales": [
+      "Dua waktu di pasar yang sama menunjukkan perubahan suasana.",
+      "Jam tutup tidak disebut.",
+      "Hanya satu tempat.",
+      "Tidak ada data kedatangan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-13",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 3,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "41",
+    "visual": null,
+    "prompt": "Which sentence would best conclude the argument for hourly recording?",
+    "options": [
+      "Only a series of clips shows the transitions.",
+      "The loudest recording alone represents the full daily cycle.",
+      "One photograph settles the question of sound.",
+      "Price lists should replace all recordings."
+    ],
+    "answer": 0,
+    "explanation": "Rangkaian cuplikan memperlihatkan perubahan antarmomen.",
+    "rationales": [
+      "Rangkaian cuplikan memperlihatkan perubahan antarmomen.",
+      "Bertentangan dengan pengambilan berkala.",
+      "Foto tidak menangkap suara.",
+      "Mengalihkan fokus ke harga."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "12-14",
+    "subject": 5,
+    "topic": 12,
+    "difficulty": 4,
+    "competency": "Menentukan tujuan",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "41",
+    "visual": null,
+    "prompt": "What is the author’s attitude toward the archive’s claim, as reflected in the opening description?",
+    "options": [
+      "Mocking, using exaggerated insults",
+      "Dismissive, denying any change",
+      "Supportive, citing observations",
+      "Hostile to multilingual traders"
+    ],
+    "answer": 2,
+    "explanation": "Kontras sunyi dan ramai memberi contoh yang mendukung klaim.",
+    "rationales": [
+      "Tidak ada ejekan.",
+      "Perubahan justru ditunjukkan.",
+      "Kontras sunyi dan ramai memberi contoh yang mendukung klaim.",
+      "Tidak ada penilaian negatif."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-05",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 3,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "44",
+    "visual": null,
+    "prompt": "Why might the butterfly map mislead readers?",
+    "options": [
+      "Parks were excluded.",
+      "It may also map observer activity.",
+      "The map measured rainfall.",
+      "All photographs were rejected."
+    ],
+    "answer": 1,
+    "explanation": "Lokasi pengamatan memengaruhi sebaran laporan.",
+    "rationales": [
+      "Taman paling banyak dikunjungi.",
+      "Lokasi pengamatan memengaruhi sebaran laporan.",
+      "Objeknya kupu-kupu.",
+      "Peta terbentuk dari unggahan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-06",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 4,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "44",
+    "visual": null,
+    "prompt": "Which observation would most directly challenge the belief that a blank area contains no butterflies?",
+    "options": [
+      "A verified local sighting",
+      "Fewer observers elsewhere",
+      "A larger map with the same records",
+      "More photos from a known park"
+    ],
+    "answer": 0,
+    "explanation": "Satu temuan sah menyangkal ketiadaan mutlak.",
+    "rationales": [
+      "Satu temuan sah menyangkal ketiadaan mutlak.",
+      "Tidak memberi bukti kehadiran setempat.",
+      "Skala tidak menambah pengamatan.",
+      "Lokasi berbeda."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-07",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 3,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "44",
+    "visual": null,
+    "prompt": "What does “simply” suggest about the blank areas?",
+    "options": [
+      "They are easy to reach.",
+      "A lack of visits could be sufficient to explain missing records.",
+      "Observers have already explored those areas in detail.",
+      "They are certainly empty of insects."
+    ],
+    "answer": 1,
+    "explanation": "Ketiadaan kunjungan ditawarkan sebagai penjelasan sederhana yang mungkin.",
+    "rationales": [
+      "Bukan kemudahan akses.",
+      "Ketiadaan kunjungan ditawarkan sebagai penjelasan sederhana yang mungkin.",
+      "Justru mungkin belum dikunjungi.",
+      "Might menunjukkan kemungkinan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-08",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 3,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "45",
+    "visual": null,
+    "prompt": "What factor besides money may influence cup returns?",
+    "options": [
+      "A ban on reusable cups",
+      "A new coffee recipe confirmed by staff",
+      "Convenience of returning the cups",
+      "A higher deposit"
+    ],
+    "answer": 2,
+    "explanation": "Penutupan stasiun mengurangi kemudahan sementara jumlah uang tetap.",
+    "rationales": [
+      "Tidak ada pelarangan.",
+      "Tidak dinyatakan.",
+      "Penutupan stasiun mengurangi kemudahan sementara jumlah uang tetap.",
+      "Nilai tetap."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-09",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 4,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "45",
+    "visual": null,
+    "prompt": "Which finding would strengthen the convenience explanation?",
+    "options": [
+      "The cups were the same color both weeks.",
+      "The café changed its menu and deposit together.",
+      "Reopening alone restored returns.",
+      "A different city sold more coffee."
+    ],
+    "answer": 2,
+    "explanation": "Pemulihan setelah akses kembali mendukung dugaan dengan faktor lain tetap.",
+    "rationales": [
+      "Tidak menguji akses.",
+      "Dua perubahan mengaburkan sebab.",
+      "Pemulihan setelah akses kembali mendukung dugaan dengan faktor lain tetap.",
+      "Populasi berbeda."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-10",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 3,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "45",
+    "visual": null,
+    "prompt": "What can be concluded with certainty about the deposit over the two weeks?",
+    "options": [
+      "It had no effect on anyone.",
+      "It was never refunded.",
+      "Its amount did not change.",
+      "It doubled in week two."
+    ],
+    "answer": 2,
+    "explanation": "Teks menyebut deposit tetap sama.",
+    "rationales": [
+      "Efek absolut tidak diketahui.",
+      "Refundable dan pengembalian tidak mendukung klaim itu.",
+      "Teks menyebut deposit tetap sama.",
+      "Bertentangan."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-11",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 4,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "46",
+    "visual": null,
+    "prompt": "Why is the missing time record important?",
+    "options": [
+      "Highlighting was prohibited.",
+      "The interval between reading and testing is unknown.",
+      "Summarizing might have taken longer.",
+      "The groups read different articles."
+    ],
+    "answer": 2,
+    "explanation": "Durasi tambahan dapat menjelaskan perbedaan daya ingat.",
+    "rationales": [
+      "Satu kelompok menandai teks.",
+      "Jeda satu minggu diketahui.",
+      "Durasi tambahan dapat menjelaskan perbedaan daya ingat.",
+      "Artikelnya sama."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-12",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 3,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "46",
+    "visual": null,
+    "prompt": "Which statement stays closest to the reported evidence on recall?",
+    "options": [
+      "Both groups worked equally long.",
+      "Summaries always improve every skill.",
+      "Summarizers recalled more in this test.",
+      "Highlighting eliminates memory."
+    ],
+    "answer": 2,
+    "explanation": "Kesimpulan dibatasi pada kelompok dan tes yang dilaporkan.",
+    "rationales": [
+      "Durasi tidak dicatat.",
+      "Generalisasi terlalu luas.",
+      "Kesimpulan dibatasi pada kelompok dan tes yang dilaporkan.",
+      "Tidak ada hasil nol."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-13",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 4,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "46",
+    "visual": null,
+    "prompt": "What would a follow-up with equal working time address most directly?",
+    "options": [
+      "Whether a year is longer than a week",
+      "Whether all articles are identical in difficulty worldwide",
+      "Differences in the original article between groups",
+      "A possible difference in duration of engagement"
+    ],
+    "answer": 3,
+    "explanation": "Menyamakan waktu mengendalikan perbedaan lama kegiatan.",
+    "rationales": [
+      "Bukan tujuan eksperimen.",
+      "Tidak menilai semua artikel.",
+      "Artikel sudah sama.",
+      "Menyamakan waktu mengendalikan perbedaan lama kegiatan."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "13-14",
+    "subject": 5,
+    "topic": 13,
+    "difficulty": 5,
+    "competency": "Menyimpulkan informasi",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "46",
+    "visual": null,
+    "prompt": "Even with equal time, which contrast remains bundled with the difference in study methods as described?",
+    "options": [
+      "Receiving different recall intervals",
+      "Taking tests on different continents",
+      "Working during reading versus after reading",
+      "Reading two unrelated texts"
+    ],
+    "answer": 2,
+    "explanation": "Metode dan saat kegiatan berubah bersamaan sehingga perlu dipisah dalam desain lanjutan.",
+    "rationales": [
+      "Kedua kelompok diuji setelah seminggu.",
+      "Tidak disebut.",
+      "Metode dan saat kegiatan berubah bersamaan sehingga perlu dipisah dalam desain lanjutan.",
+      "Teks sama."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 2,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-05",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 3,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "47",
+    "visual": "47",
+    "prompt": "Jika sudah dibuat 6 tas, berapa dompet tambahan maksimum?",
+    "options": [
+      "8",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Waktu tersisa 120 menit pada tiap tahap. Batas potong 12 dan jahit 8, ambil yang kecil.",
+    "rationales": [
+      "Waktu tersisa 120 menit pada tiap tahap. Batas potong 12 dan jahit 8, ambil yang kecil.",
+      "Masih ada kapasitas.",
+      "Hanya memeriksa potong.",
+      "Jahit butuh 150 menit."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-06",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 4,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "47",
+    "visual": "47",
+    "prompt": "Dengan t tas dan d dompet, model kendala waktu yang setara adalah …",
+    "options": [
+      "2t + d ≤ 24 dan 2t + 3d ≤ 36",
+      "2t + d ≤ 24 dan 2t + 3d ≤ 18",
+      "t + 2d ≤ 24 dan 2t + 3d ≤ 36",
+      "2t + d ≥ 24 dan 2t + 3d ≥ 36"
+    ],
+    "answer": 0,
+    "explanation": "Bagi batas pemotongan dengan 10 dan penjahitan dengan 5 beserta semua koefisiennya.",
+    "rationales": [
+      "Bagi batas pemotongan dengan 10 dan penjahitan dengan 5 beserta semua koefisiennya.",
+      "Batas kedua dibagi tidak konsisten.",
+      "Waktu potong tertukar.",
+      "Waktu tersedia merupakan batas atas."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-07",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 5,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "47",
+    "visual": "47",
+    "prompt": "Berapa laba maksimum dalam ribuan rupiah untuk produksi koperasi itu?",
+    "options": [
+      "396",
+      "414",
+      "432",
+      "360"
+    ],
+    "answer": 1,
+    "explanation": "Kedua batas bertemu di 9 tas dan 6 dompet. Laba 270 + 144 mengungguli sudut 12 tas saja (360) atau 12 dompet saja (288). Fungsi linear maksimum di titik sudut.",
+    "rationales": [
+      "Lebih rendah dari kombinasi 9 dan 6.",
+      "Kedua batas bertemu di 9 tas dan 6 dompet. Laba 270 + 144 mengungguli sudut 12 tas saja (360) atau 12 dompet saja (288). Fungsi linear maksimum di titik sudut.",
+      "Kombinasi 8 tas dan 8 dompet melampaui waktu jahit.",
+      "Hanya membuat tas."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-08",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 3,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "48",
+    "visual": null,
+    "prompt": "Penumpang yang tiba dengan bus ketiga paling cepat naik kereta pukul …",
+    "options": [
+      "07.06",
+      "07.00",
+      "06.54",
+      "07.12"
+    ],
+    "answer": 3,
+    "explanation": "Bus ketiga tiba 06.54, siap 06.58. Keberangkatan setelah 06.54 ialah 07.12.",
+    "rationales": [
+      "Bukan kelipatan 18 dari 06.00.",
+      "Bukan jadwal kereta.",
+      "Belum sempat berjalan.",
+      "Bus ketiga tiba 06.54, siap 06.58. Keberangkatan setelah 06.54 ialah 07.12."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-09",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 4,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "48",
+    "visual": null,
+    "prompt": "Mulai keberangkatan dan kedatangan pertama, setelah berapa menit pola relatif kedua jadwal berulang lengkap?",
+    "options": [
+      "6",
+      "72",
+      "48",
+      "42"
+    ],
+    "answer": 1,
+    "explanation": "KPK dari 18 dan 24 adalah 72. Offset tetap 6 menit.",
+    "rationales": [
+      "FPB, bukan periode bersama.",
+      "KPK dari 18 dan 24 adalah 72. Offset tetap 6 menit.",
+      "Bukan kelipatan 18.",
+      "Jumlah interval."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-10",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 4,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "48",
+    "visual": null,
+    "prompt": "Dari tiga bus pertama, berapa selisih waktu terkecil antara tiba dan berangkat dengan kereta pertama yang dapat dicapai?",
+    "options": [
+      "0 menit",
+      "12 menit",
+      "4 menit",
+      "6 menit"
+    ],
+    "answer": 3,
+    "explanation": "Selisih untuk 06.06, 06.30, dan 06.54 berturut-turut 12, 6, dan 18 menit.",
+    "rationales": [
+      "Tidak memenuhi waktu berjalan.",
+      "Hanya bus pertama.",
+      "Hanya batas bawah, bukan selisih jadwal.",
+      "Selisih untuk 06.06, 06.30, dan 06.54 berturut-turut 12, 6, dan 18 menit."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-11",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 3,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "49",
+    "visual": null,
+    "prompt": "Jika semua minuman terjual, berapa penjualan minimum agar stan mulai untung?",
+    "options": [
+      "20 gelas",
+      "12 gelas",
+      "21 gelas",
+      "30 gelas"
+    ],
+    "answer": 2,
+    "explanation": "Kontribusi 9 ribu per gelas harus melebihi 180 ribu. Dua puluh baru impas.",
+    "rationales": [
+      "Laba nol.",
+      "Hanya menutup sewa sebelum bahan.",
+      "Kontribusi 9 ribu per gelas harus melebihi 180 ribu. Dua puluh baru impas.",
+      "Bukan minimum."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-12",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 4,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "49",
+    "visual": null,
+    "prompt": "Jika dibuat 50 gelas dan 80% laku, berapa laba harian?",
+    "options": [
+      "Rp180 ribu",
+      "Rp300 ribu",
+      "Rp120 ribu",
+      "Rp270 ribu"
+    ],
+    "answer": 2,
+    "explanation": "Pendapatan 40 × 15 = 600 ribu. Kurangi bahan 300 dan sewa 180 ribu.",
+    "rationales": [
+      "Hanya membebankan bahan yang laku.",
+      "Belum mengurangi sewa.",
+      "Pendapatan 40 × 15 = 600 ribu. Kurangi bahan 300 dan sewa 180 ribu.",
+      "Semua dianggap laku."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-13",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 5,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "49",
+    "visual": null,
+    "prompt": "Stan membuat 60 gelas. Sebanyak 30 terjual dengan harga biasa dan sisanya habis dengan diskon sama. Berapa diskon maksimal agar tidak rugi?",
+    "options": [
+      "80%",
+      "90%",
+      "50%",
+      "20%"
+    ],
+    "answer": 0,
+    "explanation": "Biaya 540 ribu, pendapatan awal 450 ribu. Sisa 30 gelas harus menghasilkan 90 ribu atau 3 ribu per gelas, yakni 20% harga.",
+    "rationales": [
+      "Biaya 540 ribu, pendapatan awal 450 ribu. Sisa 30 gelas harus menghasilkan 90 ribu atau 3 ribu per gelas, yakni 20% harga.",
+      "Sisa pendapatan hanya 45 ribu.",
+      "Masih untung, belum maksimal.",
+      "Itu fraksi harga minimum."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "14-14",
+    "subject": 6,
+    "topic": 14,
+    "difficulty": 3,
+    "competency": "Membangun model",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "49",
+    "visual": null,
+    "prompt": "Jika dibuat 40 gelas dan hanya 28 laku pada harga biasa, bagaimana posisi keuangan stan?",
+    "options": [
+      "Impas",
+      "Untung Rp72 ribu",
+      "Untung Rp180 ribu",
+      "Rugi Rp72 ribu"
+    ],
+    "answer": 0,
+    "explanation": "Pendapatan 420 ribu sama dengan 240 ribu bahan dan 180 ribu sewa.",
+    "rationales": [
+      "Pendapatan 420 ribu sama dengan 240 ribu bahan dan 180 ribu sewa.",
+      "Mengabaikan bahan yang tak laku.",
+      "Belum membayar sewa.",
+      "Menghitung biaya sisa dua kali."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-05",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 3,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "50",
+    "visual": null,
+    "prompt": "Berapa kardus pada satu lapisan lantai penuh?",
+    "options": [
+      "100",
+      "22",
+      "1.200",
+      "120"
+    ],
+    "answer": 3,
+    "explanation": "Sepanjang gudang ada 600/50 = 12 dan selebar gudang ada 400/40 = 10. Kalikan keduanya.",
+    "rationales": [
+      "Kedua arah dianggap 10.",
+      "Menjumlah banyak baris dan kolom.",
+      "Menghitung semua lapisan.",
+      "Sepanjang gudang ada 600/50 = 12 dan selebar gudang ada 400/40 = 10. Kalikan keduanya."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-06",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 4,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "50",
+    "visual": null,
+    "prompt": "Jika ruang setinggi 60 cm di bagian atas wajib kosong, berapa kapasitas kardus?",
+    "options": [
+      "720",
+      "960",
+      "1.200",
+      "1.080"
+    ],
+    "answer": 1,
+    "explanation": "Tinggi efektif 240 cm atau 8 lapisan. Setiap lapisan berisi 120.",
+    "rationales": [
+      "Hanya enam lapisan.",
+      "Tinggi efektif 240 cm atau 8 lapisan. Setiap lapisan berisi 120.",
+      "Tidak menyisakan ruang.",
+      "Hanya menyisakan 30 cm."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-07",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 3,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "50",
+    "visual": null,
+    "prompt": "Sebuah lorong selebar 1 m sepanjang sisi 6 m dikosongkan di lantai. Tanpa batas tambahan pada tinggi, berapa baris utuh selebar 40 cm muat melintang di sisa ruang?",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Lebar sisa 300 cm. Hasil 7,5 dibulatkan ke bawah karena baris harus utuh.",
+    "rationales": [
+      "Butuh 320 cm.",
+      "Lebar sisa 300 cm. Hasil 7,5 dibulatkan ke bawah karena baris harus utuh.",
+      "Masih cukup satu baris lagi.",
+      "Lebar sebelum lorong."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-08",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 3,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "51",
+    "visual": "assets/illustrations/51.svg",
+    "prompt": "Berapa panjang satu putaran lintasan pertama?",
+    "options": [
+      "300 m",
+      "440 m",
+      "380 m",
+      "270 m"
+    ],
+    "answer": 2,
+    "explanation": "Dua busur membentuk lingkaran 220 m. Tambahkan 160 m ruas lurus.",
+    "rationales": [
+      "Satu ruas terlupa.",
+      "Dua lingkaran tanpa ruas.",
+      "Dua busur membentuk lingkaran 220 m. Tambahkan 160 m ruas lurus.",
+      "Hanya satu busur."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-09",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 4,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "51",
+    "visual": "assets/illustrations/51.svg",
+    "prompt": "Agar jarak lomba satu putaran sama, seberapa jauh titik mulai lintasan luar harus dimajukan?",
+    "options": [
+      "22 m",
+      "7 m",
+      "11 m",
+      "44 m"
+    ],
+    "answer": 0,
+    "explanation": "Selisih keliling busur 2π × 3,5 = 22 m. Bagian lurus sama.",
+    "rationales": [
+      "Selisih keliling busur 2π × 3,5 = 22 m. Bagian lurus sama.",
+      "Selisih diameter.",
+      "Satu setengah lingkaran saja.",
+      "Dua kali selisih."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-10",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 5,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "51",
+    "visual": "assets/illustrations/51.svg",
+    "prompt": "Berapa luas daerah yang dibatasi lintasan pertama?",
+    "options": [
+      "6.650 m²",
+      "5.600 m²",
+      "13.300 m²",
+      "9.450 m²"
+    ],
+    "answer": 3,
+    "explanation": "Persegi panjang 80 × 70 ditambah lingkaran 22/7 × 35² menghasilkan 5.600 + 3.850.",
+    "rationales": [
+      "Lebar persegi panjang memakai jari-jari.",
+      "Busur diabaikan.",
+      "Menghitung dua lingkaran penuh.",
+      "Persegi panjang 80 × 70 ditambah lingkaran 22/7 × 35² menghasilkan 5.600 + 3.850."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-11",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 3,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "52",
+    "visual": "assets/illustrations/52.svg",
+    "prompt": "Berapa panjang sisi miring penampang atap?",
+    "options": [
+      "5 m",
+      "√73 m",
+      "4 m",
+      "7 m"
+    ],
+    "answer": 0,
+    "explanation": "Separuh alas 4 dan tinggi 3 membentuk segitiga siku-siku dengan sisi miring √25.",
+    "rationales": [
+      "Separuh alas 4 dan tinggi 3 membentuk segitiga siku-siku dengan sisi miring √25.",
+      "Memakai alas penuh.",
+      "Hanya proyeksi mendatar.",
+      "Menjumlah kaki."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-12",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 4,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "52",
+    "visual": "assets/illustrations/52.svg",
+    "prompt": "Jika tiap lembar bahan menutup efektif 1,5 m² dan tidak ada sisa pemotongan, berapa lembar untuk kedua bidang?",
+    "options": [
+      "120",
+      "64",
+      "80",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "Luas 2 × 5 × 12 = 120 m². Bagi dengan 1,5.",
+    "rationales": [
+      "Luas bukan jumlah lembar.",
+      "Memakai proyeksi lantai.",
+      "Luas 2 × 5 × 12 = 120 m². Bagi dengan 1,5.",
+      "Satu bidang saja."
+    ],
+    "seconds": 93,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-13",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 3,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "52",
+    "visual": "assets/illustrations/52.svg",
+    "prompt": "Berapa volume ruang berbentuk prisma segitiga di bawah kedua bidang hingga bidang alas penampang?",
+    "options": [
+      "120 m³",
+      "144 m³",
+      "72 m³",
+      "288 m³"
+    ],
+    "answer": 1,
+    "explanation": "Luas penampang 8 × 3/2 = 12 m². Kalikan 12 m panjang bangunan.",
+    "rationales": [
+      "Nilai luas atap.",
+      "Luas penampang 8 × 3/2 = 12 m². Kalikan 12 m panjang bangunan.",
+      "Membagi dua sekali lagi.",
+      "Menganggap balok penuh."
+    ],
+    "seconds": 76,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  },
+  {
+    "id": "15-14",
+    "subject": 6,
+    "topic": 15,
+    "difficulty": 5,
+    "competency": "Menalar ukuran",
+    "format": "Pilihan tunggal",
+    "year": 2027,
+    "passage": "52",
+    "visual": "assets/illustrations/52.svg",
+    "prompt": "Bila tinggi penampang dinaikkan menjadi 6 m tanpa mengubah alas dan panjang bangunan, berapa faktor pengali luas kedua bidang atap?",
+    "options": [
+      "2",
+      "√52/5",
+      "52/25",
+      "6/5"
+    ],
+    "answer": 1,
+    "explanation": "Sisi miring berubah dari 5 menjadi √(4² + 6²). Panjang bangunan tetap sehingga rasio luas sama dengan rasio sisi miring.",
+    "rationales": [
+      "Tinggi berlipat, sisi miring tidak.",
+      "Sisi miring berubah dari 5 menjadi √(4² + 6²). Panjang bangunan tetap sehingga rasio luas sama dengan rasio sisi miring.",
+      "Itu kuadrat rasio panjang.",
+      "Memakai tinggi baru sebagai sisi miring."
+    ],
+    "seconds": 110,
+    "source": "SagaToEdu",
+    "revision": 1,
+    "validation": {
+      "status": "model-reviewed",
+      "human": false
+    }
+  }
+]
