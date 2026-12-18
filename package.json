@@ -1,7 +1,0 @@
-{
-  "type": "module",
-  "private": true,
-  "scripts": {
-    "test": "node scripts/validate-content.mjs && node scripts/validate-tryouts.mjs && node scripts/check-duplicates.mjs && node tests/math.mjs"
-  }
-}
