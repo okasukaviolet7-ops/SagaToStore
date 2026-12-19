@@ -1,0 +1,7 @@
+{
+ "year":2027,"announced":{"akademik":76,"vokasi":44,"ptkin":39},
+ "rosterVerified":false,
+ "snbp":{"max":2,"localIfTwo":true,"minimumReportPercent":50,"maximumOthersPercent":50,"maxSupporting":2,"completeTka":true},
+ "snbt":{"max":4,"academicCounts":{"1":[0,1],"2":[0,1,2],"3":[0,1,2],"4":[1,2]},"requireD3":{"3":[0],"4":[1,2]},"excludedSNBP":[2025,2026,2027],"graduates":[2025,2026,2027]},
+ "dates":[["Pengumuman kuota sekolah","2026-12-29"],["Sanggah kuota","2026-12-29","2027-01-15"],["Akun sekolah","2027-01-04","2027-01-22"],["Pengisian PDSS","2027-01-04","2027-02-01"],["Akun siswa SNBP","2027-01-13","2027-02-16"],["Pendaftaran SNBP","2027-02-02","2027-02-16"],["Hasil SNBP","2027-03-30"],["Unduh kartu SNBP","2027-02-02","2027-04-30"],["Akun siswa SNBT","2027-01-13","2027-04-05"],["Pendaftaran UTBK-SNBT","2027-03-29","2027-04-05"],["Pembayaran UTBK","2027-03-29","2027-04-06"],["Unduh kartu UTBK","2027-04-11","2027-04-14"],["Pelaksanaan UTBK","2027-04-20","2027-04-29"],["Sanggah keikutsertaan UTBK","2027-05-07","2027-05-11"],["Hasil SNBT","2027-06-01"],["Unduh sertifikat UTBK","2027-06-01","2027-07-23"]]
+}

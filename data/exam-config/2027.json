@@ -1,0 +1,13 @@
+{
+ "year":2027,"minutes":195,"total":160,"start":"2027-04-20","end":"2027-04-29",
+ "source":"https://files.snpmb.id/web2027/Informasi%20SNPMB%202027.pdf",
+ "navigation":"free","sections":[
+ ["Penalaran Umum",30,["Penalaran Induktif","Penalaran Deduktif","Penalaran Kuantitatif"]],
+ ["Pengetahuan dan Pemahaman Umum",20,["Makna dalam konteks","Hubungan gagasan"]],
+ ["Pemahaman Bacaan dan Menulis",20,["Kalimat efektif","Kepaduan paragraf"]],
+ ["Pengetahuan Kuantitatif",20,["Aljabar dan fungsi","Data dan peluang"]],
+ ["Literasi Ilmu Pengetahuan",30,["Penyelidikan ilmiah","Teknologi dan data","Sosial dan humaniora"]],
+ ["Literasi Bahasa Inggris",20,["Main idea and purpose","Inference and evidence"]],
+ ["Penalaran Matematika",20,["Pemodelan kuantitatif","Geometri dan pengukuran"]]
+ ]
+}

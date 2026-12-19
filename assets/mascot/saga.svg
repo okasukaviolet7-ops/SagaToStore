@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 1240 1270" role="img" aria-label="Profesor Saga">
+<defs>
+<linearGradient id="gold" x2="0.4" y2="1"><stop stop-color="#ffdc87"/><stop offset="1" stop-color="#ee9931"/></linearGradient>
+<linearGradient id="glass" x2=".4" y2="1"><stop stop-color="#22253c"/><stop offset="1" stop-color="#424d72"/></linearGradient>
+<linearGradient id="coat" x2=".6" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e6e7f6"/></linearGradient>
+</defs>
+<g class="legs" fill="#242c50" stroke="#0e1634" stroke-width="16">
+<path d="M459 1185H637L612 1460H351Q343 1396 438 1377Z"/>
+<path d="M655 1185H809L863 1375Q960 1384 969 1460H674Z"/></g>
+<g class="body" fill="#11162d" stroke="#11162d" stroke-width="18" stroke-linejoin="round" stroke-linecap="round">
+<g class="scarf">
+<path fill="#295ab9" d="M385 780Q305 830 199 896T78 1059L144 1070Q121 1149 249 1176Q283 1055 497 885Z"/>
+<path fill="#3b79ee" stroke="none" d="M368 810Q110 954 99 1049L160 1058Q190 941 393 841"/>
+</g>
+<path fill="url(#coat)" d="M262 1217L472 784H807L1016 1216Q656 1299 262 1217Z"/>
+<path d="M543 1250L581 834L750 869L784 1251" fill="#34394f"/>
+<path d="M304 1140L330 1108L523 1170L510 1222Z M794 1176L933 1133L888 1070L759 1120Z" fill="#c4c8df" stroke="none"/>
+<path d="M386 1240L460 1077M926 1232L845 1061" stroke="#989fbd" stroke-width="10"/>
+<g class="point">
+<path fill="url(#coat)" d="M803 902L941 703Q1144 711 1097 830Q1060 976 947 1005H803Z"/>
+<path fill="white" stroke="none" d="M919 773L946 727L1063 778Q1116 804 1016 935Q1073 837 1057 811Z"/>
+<path fill="#ffead3" d="M963 642Q1015 501 1058 539Q1080 560 1041 622C1119 638 1136 762 1047 774Q916 749 936 673Q950 628 1004 647C1057 668 1027 735 989 702"/>
+</g>
+<g class="head">
+<path fill="#303956" d="M264 464L922 316Q928 454 1005 467Q1001 515 937 538Q939 653 839 711L429 704Q287 761 200 651Z"/>
+<path fill="url(#coat)" d="M349 644Q345 679 302 749Q230 728 227 655Q179 674 125 640L191 574Q80 577 61 457C201 453 170 221 397 182C390 64 735-63 732 134L850 170Q923 182 976 146Q1028 264 903 296L518 514Z"/>
+<path fill="#d9dbed" stroke="none" d="M75 479C231 516 195 358 325 315Q268 409 274 495L341 647L296 729Q235 703 235 632Q200 658 150 633L246 537Q113 603 75 479M534 160Q629 48 705 117L701 156M889 226Q962 254 980 189Q974 263 909 279Z"/>
+<path fill="#ffead5" d="M338 523Q309 646 420 731L610 788Q864 752 903 600Q920 469 769 304L574 319Z"/>
+<path fill="#fff9f1" stroke="none" d="M843 421Q936 570 856 668Q896 575 815 435"/>
+<path fill="#e7e9f6" d="M306 489C256 631 375 690 469 646Q416 602 447 491Z"/>
+<path fill="url(#coat)" d="M251 467Q406 508 515 301L736 239Q854 325 1028 308Q1017 400 928 430Q978 501 906 551Q893 443 753 322Q739 435 648 447Q668 406 619 347Q587 412 529 426L517 402C495 522 296 634 251 467Z"/>
+<path fill="#dadbed" stroke="none" d="M767 318Q830 395 979 363Q960 393 899 429Q846 418 767 318M310 519Q433 536 490 416Q452 562 310 519"/>
+<path fill="#a0653e" d="M285 463C306 292 524 210 690 200Q863 178 920 311L873 315Q764 212 598 304L457 352Q386 468 285 463Z"/>
+<path stroke="#be8052" stroke-width="24" d="M326 404L380 361M635 237L655 233"/>
+<g transform="rotate(-18 495 252)">
+<ellipse cx="495" cy="260" rx="119" ry="87"/>
+<ellipse cx="495" cy="240" rx="118" ry="80" fill="url(#gold)" stroke-width="14"/>
+<ellipse cx="497" cy="229" rx="90" ry="50" stroke="#ffe3a1" stroke-width="12" fill="url(#glass)"/>
+<path d="M411 206Q473 141 581 201" fill="none" stroke="#fff5d7" stroke-width="8"/>
+</g>
+<g transform="rotate(15 781 211)">
+<ellipse cx="787" cy="238" rx="105" ry="67"/>
+<ellipse cx="779" cy="205" rx="110" ry="76" fill="url(#gold)" stroke-width="14"/>
+<ellipse cx="779" cy="193" rx="84" ry="46" stroke="#ffe3a1" stroke-width="11" fill="url(#glass)"/>
+<path d="M724 152Q804 110 860 173" stroke="#fff5d7" stroke-width="7" fill="none"/>
+</g>
+<g fill="none" stroke-width="14" transform="rotate(-10 690 534)">
+<circle cx="587" cy="520" r="96"/><ellipse cx="812" cy="529" rx="78" ry="94"/>
+<path d="M683 518Q704 493 733 516M490 523L448 532"/>
+<g stroke="#281d26" stroke-width="10" class="brows"><path d="M576 463q16 -11 33 -3M790 465q16 -9 30 2"/></g>
+<g class="eyes" fill="#0d0c15" stroke="none"><ellipse cx="613" cy="526" rx="27" ry="59"/><ellipse cx="789" cy="532" rx="25" ry="58"/></g>
+</g>
+<g class="mouth" stroke-width="10"><path d="M687 614Q728 614 768 599C777 691 688 737 687 614Z"/><path fill="#ff8970" stroke="none" d="M694 640Q721 619 755 648Q719 724 694 640"/></g>
+</g>
+<path fill="#305fd0" d="M384 843C291 751 424 646 663 762L855 715Q912 803 751 881L621 888Q457 772 384 843Z"/>
+<path fill="#518fff" stroke="none" d="M372 790Q353 651 725 785C603 781 422 663 372 790"/>
+<path d="M657 1147V1216L692 1191L731 1213V1135" fill="url(#gold)" stroke-width="13"/>
+<g transform="matrix(1 -.14 -.23 1 649 824)">
+<rect width="325" height="339" rx="21" fill="#303953" stroke-width="15"/>
+<path d="M11 23V314L42 332V42Z" fill="#48577d" stroke="none"/>
+<path d="M43 41V312" stroke-width="9"/>
+<path d="M12 4Q15 32 53 32H321L289 0Z" fill="white" stroke-width="12"/>
+<path d="M265 39H316V95Q287 91 297 60Q265 65 265 39M260 331H302Q318 331 317 310V274Q288 281 292 309Z" fill="url(#gold)" stroke="none"/>
+<text x="58" y="169" textLength="245" lengthAdjust="spacingAndGlyphs" font-family="Arial,sans-serif" font-weight="bold" font-size="65" fill="white" stroke="none">Saga<tspan fill="#87bdff">To</tspan>Edu</text>
+<path d="M82 216Q183 182 274 201" fill="none" stroke="#7ab3ff" stroke-width="10"/>
+</g>
+<g class="write">
+<path d="M502 979L478 891L521 949L494 898L534 857" fill="#fff" stroke-width="10"/>
+<path fill="url(#coat)" d="M558 970Q459 927 367 973Q426 932 575 975C555 1133 528 1190 455 1174C81 1104 371 857 454 810Q495 792 566 850L573 970Z" stroke-width="16"/>
+<path d="M408 1148Q409 1031 489 977M454 837Q487 862 484 952" stroke="#9298b6" fill="none" stroke-width="11"/>
+<path d="M538 864L497 901L526 961" fill="none" stroke-width="10"/>
+<path d="M492 1148Q479 1071 562 977L581 1009Q551 1134 492 1148Z" fill="#343c5f"/>
+<path d="M496 1106Q530 944 628 985Q669 1005 650 1056L627 1042C705 1117 563 1160 496 1106Z" fill="#ffe9d2" stroke-width="15"/>
+<path class="pencil" d="M555 1071L751 861L783 896L563 1098L514 1112Z" fill="#ffc34c" stroke-width="10"/>
+</g>
+</g>
+<g class="idea" transform="rotate(24 1130 426)" stroke="#ed991c" fill="#ffe79e" stroke-linecap="round" stroke-width="16">
+<path d="M1093 501C1097 472 1056 469 1056 420A74 74 0 1 1 1204 420C1204 469 1165 472 1165 501V520Q1130 545 1093 520Z"/>
+<path d="M1093 508H1165M1130 498V449L1105 431M1130 449L1155 431M1130 316V287M1059 341L1038 319M1201 341L1222 319" stroke-width="14" fill="none"/>
+</g>
+<text class="symbol" x="1040" y="215" font-size="155" font-family="sans-serif" font-weight="900" fill="#3659d9"></text>
+</svg>
